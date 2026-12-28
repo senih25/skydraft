@@ -1,0 +1,50 @@
+<problems>
+<problem>
+  <file>file://$PROJECT_DIR$/skydraft/demo.py</file>
+  <line>408</line>
+  <module>skydraft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/skydraft/demo.py" />
+  <problem_class id="DuplicatedCode" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Duplicated code fragment</problem_class>
+  <description>Duplicate code: lines 408-415</description>
+  <highlighted_element>total_games = max(1, len(games))</highlighted_element>
+  <language>Python</language>
+  <offset>4</offset>
+  <length>32</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/skydraft/demo.py</file>
+  <line>421</line>
+  <module>skydraft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/skydraft/demo.py" />
+  <problem_class id="DuplicatedCode" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Duplicated code fragment</problem_class>
+  <description>Duplicate code: lines 421-426</description>
+  <highlighted_element>team_series_map: dict[str, list[dict[str, Any]]] = defaultdict(list)</highlighted_element>
+  <language>Python</language>
+  <offset>4</offset>
+  <length>68</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/skydraft/ingest.py</file>
+  <line>517</line>
+  <module>skydraft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/skydraft/ingest.py" />
+  <problem_class id="DuplicatedCode" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Duplicated code fragment</problem_class>
+  <description>Duplicate code: lines 517-524</description>
+  <highlighted_element>total_games = max(1, len(games_out))</highlighted_element>
+  <language>Python</language>
+  <offset>4</offset>
+  <length>36</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/skydraft/ingest.py</file>
+  <line>574</line>
+  <module>skydraft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/skydraft/ingest.py" />
+  <problem_class id="DuplicatedCode" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Duplicated code fragment</problem_class>
+  <description>Duplicate code: lines 574-578</description>
+  <highlighted_element>team_series: dict[str, list[dict[str, Any]]] = defaultdict(list)</highlighted_element>
+  <language>Python</language>
+  <offset>4</offset>
+  <length>64</length>
+</problem>
+</problems>

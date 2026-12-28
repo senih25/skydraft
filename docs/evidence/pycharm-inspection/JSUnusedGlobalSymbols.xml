@@ -1,0 +1,59 @@
+<problems is_local_tool="true">
+<problem>
+  <file>file://$PROJECT_DIR$/web/src/lib/data.ts</file>
+  <line>628</line>
+  <module>skydraft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/web/src/lib/data.ts" />
+  <problem_class id="JSUnusedGlobalSymbols" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Unused global symbol</problem_class>
+  <description>Unused function seriesForTeam</description>
+  <highlighted_element>seriesForTeam</highlighted_element>
+  <language>JavaScript</language>
+  <offset>16</offset>
+  <length>13</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/web/src/lib/data.ts</file>
+  <line>664</line>
+  <module>skydraft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/web/src/lib/data.ts" />
+  <problem_class id="JSUnusedGlobalSymbols" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Unused global symbol</problem_class>
+  <description>Unused function formatDuration</description>
+  <highlighted_element>formatDuration</highlighted_element>
+  <language>JavaScript</language>
+  <offset>16</offset>
+  <length>14</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/web/src/lib/data.ts</file>
+  <line>670</line>
+  <module>skydraft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/web/src/lib/data.ts" />
+  <problem_class id="JSUnusedGlobalSymbols" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Unused global symbol</problem_class>
+  <description>Unused function macroDeltaLabel</description>
+  <highlighted_element>macroDeltaLabel</highlighted_element>
+  <language>JavaScript</language>
+  <offset>16</offset>
+  <length>15</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/web/src/lib/draft.ts</file>
+  <line>39</line>
+  <module>skydraft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/web/src/lib/draft.ts" />
+  <problem_class id="JSUnusedGlobalSymbols" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Unused global symbol</problem_class>
+  <description>Unused function pickNumberForSlot</description>
+  <highlighted_element>pickNumberForSlot</highlighted_element>
+  <language>JavaScript</language>
+  <offset>16</offset>
+  <length>17</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/web/src/lib/draft.ts</file>
+  <line>50</line>
+  <module>skydraft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/web/src/lib/draft.ts" />
+  <problem_class id="JSUnusedGlobalSymbols" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Unused global symbol</problem_class>
+  <description>Unused function consumedThisGame</description>
+  <highlighted_element>consumedThisGame</highlighted_element>
+  <language>JavaScript</language>
+  <offset>16</offset>
+  <length>16</length>
+</problem>
+</problems>

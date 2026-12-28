@@ -1,0 +1,50 @@
+<problems>
+<problem>
+  <file>file://$PROJECT_DIR$/web/src/styles.css</file>
+  <line>408</line>
+  <module>skydraft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/web/src/styles.css" />
+  <problem_class id="CssUnusedSymbol" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">Unused selector</problem_class>
+  <hints />
+  <description>Selector dot is never used</description>
+  <highlighted_element>.dot</highlighted_element>
+  <language>CSS</language>
+  <offset>11</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/web/src/styles.css</file>
+  <line>410</line>
+  <module>skydraft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/web/src/styles.css" />
+  <problem_class id="CssUnusedSymbol" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">Unused selector</problem_class>
+  <hints />
+  <description>Selector dot is never used</description>
+  <highlighted_element>.dot</highlighted_element>
+  <language>CSS</language>
+  <offset>19</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/web/src/styles.css</file>
+  <line>471</line>
+  <module>skydraft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/web/src/styles.css" />
+  <problem_class id="CssUnusedSymbol" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">Unused selector</problem_class>
+  <hints />
+  <description>Selector pill-red is never used</description>
+  <highlighted_element>.pill-red</highlighted_element>
+  <language>CSS</language>
+  <offset>0</offset>
+  <length>9</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/web/src/styles.css</file>
+  <line>794</line>
+  <module>skydraft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/web/src/styles.css" />
+  <problem_class id="CssUnusedSymbol" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">Unused selector</problem_class>
+  <hints />
+  <description>Selector is-even is never used</description>
+  <highlighted_element>.is-even</highlighted_element>
+  <language>CSS</language>
+  <offset>11</offset>
+  <length>8</length>
+</problem></problems>

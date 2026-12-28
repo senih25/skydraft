@@ -1,0 +1,10 @@
+<root>
+<duplicate cost="1" hash="0">
+  <fragment file="file://$PROJECT_DIR$/skydraft/demo.py" line="408" start="18919" end="19460" />
+  <fragment file="file://$PROJECT_DIR$/skydraft/ingest.py" line="517" start="21595" end="22140" />
+</duplicate>
+<duplicate cost="1" hash="0">
+  <fragment file="file://$PROJECT_DIR$/skydraft/demo.py" line="421" start="19633" end="19842" />
+  <fragment file="file://$PROJECT_DIR$/skydraft/ingest.py" line="574" start="24438" end="24638" />
+</duplicate>
+</root>

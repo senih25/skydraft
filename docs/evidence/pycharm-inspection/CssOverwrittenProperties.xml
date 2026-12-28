@@ -1,0 +1,25 @@
+<problems is_local_tool="true">
+<problem>
+  <file>file://$PROJECT_DIR$/web/src/styles.css</file>
+  <line>1075</line>
+  <module>skydraft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/web/src/styles.css" />
+  <problem_class id="CssOverwrittenProperties" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Overwritten property</problem_class>
+  <description>Property gap is overwritten #loc</description>
+  <highlighted_element>gap: 16px</highlighted_element>
+  <language>CSS</language>
+  <offset>2</offset>
+  <length>9</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/web/src/styles.css</file>
+  <line>1078</line>
+  <module>skydraft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/web/src/styles.css" />
+  <problem_class id="CssOverwrittenProperties" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Overwritten property</problem_class>
+  <description>Property gap overwrites property gap #loc</description>
+  <highlighted_element>gap: 14px</highlighted_element>
+  <language>CSS</language>
+  <offset>2</offset>
+  <length>9</length>
+</problem>
+</problems>

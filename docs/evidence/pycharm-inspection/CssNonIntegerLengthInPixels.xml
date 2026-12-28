@@ -1,0 +1,795 @@
+<problems is_local_tool="true">
+<problem>
+  <file>file://$PROJECT_DIR$/web/src/styles.css</file>
+  <line>121</line>
+  <module>skydraft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/web/src/styles.css" />
+  <problem_class id="CssNonIntegerLengthInPixels" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Non-integer length in pixels</problem_class>
+  <description>Float px values may render differently on different browsers</description>
+  <highlighted_element>12.5</highlighted_element>
+  <language>CSS</language>
+  <offset>20</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/web/src/styles.css</file>
+  <line>154</line>
+  <module>skydraft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/web/src/styles.css" />
+  <problem_class id="CssNonIntegerLengthInPixels" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Non-integer length in pixels</problem_class>
+  <description>Float px values may render differently on different browsers</description>
+  <highlighted_element>13.5</highlighted_element>
+  <language>CSS</language>
+  <offset>67</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/web/src/styles.css</file>
+  <line>233</line>
+  <module>skydraft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/web/src/styles.css" />
+  <problem_class id="CssNonIntegerLengthInPixels" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Non-integer length in pixels</problem_class>
+  <description>Float px values may render differently on different browsers</description>
+  <highlighted_element>8.5</highlighted_element>
+  <language>CSS</language>
+  <offset>13</offset>
+  <length>3</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/web/src/styles.css</file>
+  <line>273</line>
+  <module>skydraft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/web/src/styles.css" />
+  <problem_class id="CssNonIntegerLengthInPixels" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Non-integer length in pixels</problem_class>
+  <description>Float px values may render differently on different browsers</description>
+  <highlighted_element>9.5</highlighted_element>
+  <language>CSS</language>
+  <offset>13</offset>
+  <length>3</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/web/src/styles.css</file>
+  <line>280</line>
+  <module>skydraft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/web/src/styles.css" />
+  <problem_class id="CssNonIntegerLengthInPixels" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Non-integer length in pixels</problem_class>
+  <description>Float px values may render differently on different browsers</description>
+  <highlighted_element>10.5</highlighted_element>
+  <language>CSS</language>
+  <offset>23</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/web/src/styles.css</file>
+  <line>296</line>
+  <module>skydraft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/web/src/styles.css" />
+  <problem_class id="CssNonIntegerLengthInPixels" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Non-integer length in pixels</problem_class>
+  <description>Float px values may render differently on different browsers</description>
+  <highlighted_element>9.5</highlighted_element>
+  <language>CSS</language>
+  <offset>64</offset>
+  <length>3</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/web/src/styles.css</file>
+  <line>302</line>
+  <module>skydraft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/web/src/styles.css" />
+  <problem_class id="CssNonIntegerLengthInPixels" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Non-integer length in pixels</problem_class>
+  <description>Float px values may render differently on different browsers</description>
+  <highlighted_element>9.5</highlighted_element>
+  <language>CSS</language>
+  <offset>55</offset>
+  <length>3</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/web/src/styles.css</file>
+  <line>330</line>
+  <module>skydraft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/web/src/styles.css" />
+  <problem_class id="CssNonIntegerLengthInPixels" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Non-integer length in pixels</problem_class>
+  <description>Float px values may render differently on different browsers</description>
+  <highlighted_element>9.5</highlighted_element>
+  <language>CSS</language>
+  <offset>13</offset>
+  <length>3</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/web/src/styles.css</file>
+  <line>356</line>
+  <module>skydraft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/web/src/styles.css" />
+  <problem_class id="CssNonIntegerLengthInPixels" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Non-integer length in pixels</problem_class>
+  <description>Float px values may render differently on different browsers</description>
+  <highlighted_element>12.5</highlighted_element>
+  <language>CSS</language>
+  <offset>13</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/web/src/styles.css</file>
+  <line>377</line>
+  <module>skydraft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/web/src/styles.css" />
+  <problem_class id="CssNonIntegerLengthInPixels" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Non-integer length in pixels</problem_class>
+  <description>Float px values may render differently on different browsers</description>
+  <highlighted_element>11.5</highlighted_element>
+  <language>CSS</language>
+  <offset>13</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/web/src/styles.css</file>
+  <line>462</line>
+  <module>skydraft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/web/src/styles.css" />
+  <problem_class id="CssNonIntegerLengthInPixels" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Non-integer length in pixels</problem_class>
+  <description>Float px values may render differently on different browsers</description>
+  <highlighted_element>9.5</highlighted_element>
+  <language>CSS</language>
+  <offset>13</offset>
+  <length>3</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/web/src/styles.css</file>
+  <line>472</line>
+  <module>skydraft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/web/src/styles.css" />
+  <problem_class id="CssNonIntegerLengthInPixels" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Non-integer length in pixels</problem_class>
+  <description>Float px values may render differently on different browsers</description>
+  <highlighted_element>8.5</highlighted_element>
+  <language>CSS</language>
+  <offset>42</offset>
+  <length>3</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/web/src/styles.css</file>
+  <line>510</line>
+  <module>skydraft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/web/src/styles.css" />
+  <problem_class id="CssNonIntegerLengthInPixels" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Non-integer length in pixels</problem_class>
+  <description>Float px values may render differently on different browsers</description>
+  <highlighted_element>11.5</highlighted_element>
+  <language>CSS</language>
+  <offset>40</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/web/src/styles.css</file>
+  <line>545</line>
+  <module>skydraft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/web/src/styles.css" />
+  <problem_class id="CssNonIntegerLengthInPixels" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Non-integer length in pixels</problem_class>
+  <description>Float px values may render differently on different browsers</description>
+  <highlighted_element>18.5</highlighted_element>
+  <language>CSS</language>
+  <offset>28</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/web/src/styles.css</file>
+  <line>573</line>
+  <module>skydraft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/web/src/styles.css" />
+  <problem_class id="CssNonIntegerLengthInPixels" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Non-integer length in pixels</problem_class>
+  <description>Float px values may render differently on different browsers</description>
+  <highlighted_element>11.5</highlighted_element>
+  <language>CSS</language>
+  <offset>13</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/web/src/styles.css</file>
+  <line>577</line>
+  <module>skydraft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/web/src/styles.css" />
+  <problem_class id="CssNonIntegerLengthInPixels" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Non-integer length in pixels</problem_class>
+  <description>Float px values may render differently on different browsers</description>
+  <highlighted_element>12.5</highlighted_element>
+  <language>CSS</language>
+  <offset>45</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/web/src/styles.css</file>
+  <line>672</line>
+  <module>skydraft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/web/src/styles.css" />
+  <problem_class id="CssNonIntegerLengthInPixels" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Non-integer length in pixels</problem_class>
+  <description>Float px values may render differently on different browsers</description>
+  <highlighted_element>14.5</highlighted_element>
+  <language>CSS</language>
+  <offset>39</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/web/src/styles.css</file>
+  <line>740</line>
+  <module>skydraft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/web/src/styles.css" />
+  <problem_class id="CssNonIntegerLengthInPixels" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Non-integer length in pixels</problem_class>
+  <description>Float px values may render differently on different browsers</description>
+  <highlighted_element>17.5</highlighted_element>
+  <language>CSS</language>
+  <offset>28</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/web/src/styles.css</file>
+  <line>741</line>
+  <module>skydraft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/web/src/styles.css" />
+  <problem_class id="CssNonIntegerLengthInPixels" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Non-integer length in pixels</problem_class>
+  <description>Float px values may render differently on different browsers</description>
+  <highlighted_element>12.8</highlighted_element>
+  <language>CSS</language>
+  <offset>43</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/web/src/styles.css</file>
+  <line>753</line>
+  <module>skydraft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/web/src/styles.css" />
+  <problem_class id="CssNonIntegerLengthInPixels" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Non-integer length in pixels</problem_class>
+  <description>Float px values may render differently on different browsers</description>
+  <highlighted_element>11.5</highlighted_element>
+  <language>CSS</language>
+  <offset>99</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/web/src/styles.css</file>
+  <line>769</line>
+  <module>skydraft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/web/src/styles.css" />
+  <problem_class id="CssNonIntegerLengthInPixels" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Non-integer length in pixels</problem_class>
+  <description>Float px values may render differently on different browsers</description>
+  <highlighted_element>12.5</highlighted_element>
+  <language>CSS</language>
+  <offset>39</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/web/src/styles.css</file>
+  <line>777</line>
+  <module>skydraft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/web/src/styles.css" />
+  <problem_class id="CssNonIntegerLengthInPixels" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Non-integer length in pixels</problem_class>
+  <description>Float px values may render differently on different browsers</description>
+  <highlighted_element>1.5</highlighted_element>
+  <language>CSS</language>
+  <offset>65</offset>
+  <length>3</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/web/src/styles.css</file>
+  <line>800</line>
+  <module>skydraft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/web/src/styles.css" />
+  <problem_class id="CssNonIntegerLengthInPixels" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Non-integer length in pixels</problem_class>
+  <description>Float px values may render differently on different browsers</description>
+  <highlighted_element>12.5</highlighted_element>
+  <language>CSS</language>
+  <offset>77</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/web/src/styles.css</file>
+  <line>802</line>
+  <module>skydraft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/web/src/styles.css" />
+  <problem_class id="CssNonIntegerLengthInPixels" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Non-integer length in pixels</problem_class>
+  <description>Float px values may render differently on different browsers</description>
+  <highlighted_element>11.5</highlighted_element>
+  <language>CSS</language>
+  <offset>150</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/web/src/styles.css</file>
+  <line>809</line>
+  <module>skydraft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/web/src/styles.css" />
+  <problem_class id="CssNonIntegerLengthInPixels" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Non-integer length in pixels</problem_class>
+  <description>Float px values may render differently on different browsers</description>
+  <highlighted_element>10.5</highlighted_element>
+  <language>CSS</language>
+  <offset>44</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/web/src/styles.css</file>
+  <line>810</line>
+  <module>skydraft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/web/src/styles.css" />
+  <problem_class id="CssNonIntegerLengthInPixels" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Non-integer length in pixels</problem_class>
+  <description>Float px values may render differently on different browsers</description>
+  <highlighted_element>10.5</highlighted_element>
+  <language>CSS</language>
+  <offset>101</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/web/src/styles.css</file>
+  <line>826</line>
+  <module>skydraft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/web/src/styles.css" />
+  <problem_class id="CssNonIntegerLengthInPixels" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Non-integer length in pixels</problem_class>
+  <description>Float px values may render differently on different browsers</description>
+  <highlighted_element>12.5</highlighted_element>
+  <language>CSS</language>
+  <offset>26</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/web/src/styles.css</file>
+  <line>842</line>
+  <module>skydraft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/web/src/styles.css" />
+  <problem_class id="CssNonIntegerLengthInPixels" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Non-integer length in pixels</problem_class>
+  <description>Float px values may render differently on different browsers</description>
+  <highlighted_element>13.5</highlighted_element>
+  <language>CSS</language>
+  <offset>44</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/web/src/styles.css</file>
+  <line>866</line>
+  <module>skydraft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/web/src/styles.css" />
+  <problem_class id="CssNonIntegerLengthInPixels" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Non-integer length in pixels</problem_class>
+  <description>Float px values may render differently on different browsers</description>
+  <highlighted_element>12.5</highlighted_element>
+  <language>CSS</language>
+  <offset>65</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/web/src/styles.css</file>
+  <line>869</line>
+  <module>skydraft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/web/src/styles.css" />
+  <problem_class id="CssNonIntegerLengthInPixels" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Non-integer length in pixels</problem_class>
+  <description>Float px values may render differently on different browsers</description>
+  <highlighted_element>9.5</highlighted_element>
+  <language>CSS</language>
+  <offset>13</offset>
+  <length>3</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/web/src/styles.css</file>
+  <line>885</line>
+  <module>skydraft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/web/src/styles.css" />
+  <problem_class id="CssNonIntegerLengthInPixels" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Non-integer length in pixels</problem_class>
+  <description>Float px values may render differently on different browsers</description>
+  <highlighted_element>12.5</highlighted_element>
+  <language>CSS</language>
+  <offset>48</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/web/src/styles.css</file>
+  <line>967</line>
+  <module>skydraft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/web/src/styles.css" />
+  <problem_class id="CssNonIntegerLengthInPixels" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Non-integer length in pixels</problem_class>
+  <description>Float px values may render differently on different browsers</description>
+  <highlighted_element>10.5</highlighted_element>
+  <language>CSS</language>
+  <offset>13</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/web/src/styles.css</file>
+  <line>980</line>
+  <module>skydraft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/web/src/styles.css" />
+  <problem_class id="CssNonIntegerLengthInPixels" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Non-integer length in pixels</problem_class>
+  <description>Float px values may render differently on different browsers</description>
+  <highlighted_element>12.5</highlighted_element>
+  <language>CSS</language>
+  <offset>35</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/web/src/styles.css</file>
+  <line>1010</line>
+  <module>skydraft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/web/src/styles.css" />
+  <problem_class id="CssNonIntegerLengthInPixels" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Non-integer length in pixels</problem_class>
+  <description>Float px values may render differently on different browsers</description>
+  <highlighted_element>9.5</highlighted_element>
+  <language>CSS</language>
+  <offset>52</offset>
+  <length>3</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/web/src/styles.css</file>
+  <line>1012</line>
+  <module>skydraft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/web/src/styles.css" />
+  <problem_class id="CssNonIntegerLengthInPixels" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Non-integer length in pixels</problem_class>
+  <description>Float px values may render differently on different browsers</description>
+  <highlighted_element>12.7</highlighted_element>
+  <language>CSS</language>
+  <offset>45</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/web/src/styles.css</file>
+  <line>1022</line>
+  <module>skydraft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/web/src/styles.css" />
+  <problem_class id="CssNonIntegerLengthInPixels" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Non-integer length in pixels</problem_class>
+  <description>Float px values may render differently on different browsers</description>
+  <highlighted_element>9.5</highlighted_element>
+  <language>CSS</language>
+  <offset>52</offset>
+  <length>3</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/web/src/styles.css</file>
+  <line>1023</line>
+  <module>skydraft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/web/src/styles.css" />
+  <problem_class id="CssNonIntegerLengthInPixels" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Non-integer length in pixels</problem_class>
+  <description>Float px values may render differently on different browsers</description>
+  <highlighted_element>9.5</highlighted_element>
+  <language>CSS</language>
+  <offset>58</offset>
+  <length>3</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/web/src/styles.css</file>
+  <line>1062</line>
+  <module>skydraft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/web/src/styles.css" />
+  <problem_class id="CssNonIntegerLengthInPixels" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Non-integer length in pixels</problem_class>
+  <description>Float px values may render differently on different browsers</description>
+  <highlighted_element>12.5</highlighted_element>
+  <language>CSS</language>
+  <offset>13</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/web/src/styles.css</file>
+  <line>1134</line>
+  <module>skydraft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/web/src/styles.css" />
+  <problem_class id="CssNonIntegerLengthInPixels" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Non-integer length in pixels</problem_class>
+  <description>Float px values may render differently on different browsers</description>
+  <highlighted_element>9.5</highlighted_element>
+  <language>CSS</language>
+  <offset>13</offset>
+  <length>3</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/web/src/styles.css</file>
+  <line>1162</line>
+  <module>skydraft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/web/src/styles.css" />
+  <problem_class id="CssNonIntegerLengthInPixels" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Non-integer length in pixels</problem_class>
+  <description>Float px values may render differently on different browsers</description>
+  <highlighted_element>12.5</highlighted_element>
+  <language>CSS</language>
+  <offset>32</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/web/src/styles.css</file>
+  <line>1163</line>
+  <module>skydraft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/web/src/styles.css" />
+  <problem_class id="CssNonIntegerLengthInPixels" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Non-integer length in pixels</problem_class>
+  <description>Float px values may render differently on different browsers</description>
+  <highlighted_element>8.5</highlighted_element>
+  <language>CSS</language>
+  <offset>50</offset>
+  <length>3</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/web/src/styles.css</file>
+  <line>1164</line>
+  <module>skydraft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/web/src/styles.css" />
+  <problem_class id="CssNonIntegerLengthInPixels" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Non-integer length in pixels</problem_class>
+  <description>Float px values may render differently on different browsers</description>
+  <highlighted_element>7.5</highlighted_element>
+  <language>CSS</language>
+  <offset>55</offset>
+  <length>3</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/web/src/styles.css</file>
+  <line>1165</line>
+  <module>skydraft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/web/src/styles.css" />
+  <problem_class id="CssNonIntegerLengthInPixels" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Non-integer length in pixels</problem_class>
+  <description>Float px values may render differently on different browsers</description>
+  <highlighted_element>8.5</highlighted_element>
+  <language>CSS</language>
+  <offset>124</offset>
+  <length>3</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/web/src/styles.css</file>
+  <line>1184</line>
+  <module>skydraft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/web/src/styles.css" />
+  <problem_class id="CssNonIntegerLengthInPixels" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Non-integer length in pixels</problem_class>
+  <description>Float px values may render differently on different browsers</description>
+  <highlighted_element>8.5</highlighted_element>
+  <language>CSS</language>
+  <offset>51</offset>
+  <length>3</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/web/src/styles.css</file>
+  <line>1201</line>
+  <module>skydraft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/web/src/styles.css" />
+  <problem_class id="CssNonIntegerLengthInPixels" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Non-integer length in pixels</problem_class>
+  <description>Float px values may render differently on different browsers</description>
+  <highlighted_element>11.5</highlighted_element>
+  <language>CSS</language>
+  <offset>31</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/web/src/styles.css</file>
+  <line>1202</line>
+  <module>skydraft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/web/src/styles.css" />
+  <problem_class id="CssNonIntegerLengthInPixels" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Non-integer length in pixels</problem_class>
+  <description>Float px values may render differently on different browsers</description>
+  <highlighted_element>8.5</highlighted_element>
+  <language>CSS</language>
+  <offset>49</offset>
+  <length>3</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/web/src/styles.css</file>
+  <line>1205</line>
+  <module>skydraft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/web/src/styles.css" />
+  <problem_class id="CssNonIntegerLengthInPixels" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Non-integer length in pixels</problem_class>
+  <description>Float px values may render differently on different browsers</description>
+  <highlighted_element>9.5</highlighted_element>
+  <language>CSS</language>
+  <offset>48</offset>
+  <length>3</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/web/src/styles.css</file>
+  <line>1219</line>
+  <module>skydraft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/web/src/styles.css" />
+  <problem_class id="CssNonIntegerLengthInPixels" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Non-integer length in pixels</problem_class>
+  <description>Float px values may render differently on different browsers</description>
+  <highlighted_element>12.5</highlighted_element>
+  <language>CSS</language>
+  <offset>37</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/web/src/styles.css</file>
+  <line>1226</line>
+  <module>skydraft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/web/src/styles.css" />
+  <problem_class id="CssNonIntegerLengthInPixels" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Non-integer length in pixels</problem_class>
+  <description>Float px values may render differently on different browsers</description>
+  <highlighted_element>9.5</highlighted_element>
+  <language>CSS</language>
+  <offset>163</offset>
+  <length>3</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/web/src/styles.css</file>
+  <line>1234</line>
+  <module>skydraft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/web/src/styles.css" />
+  <problem_class id="CssNonIntegerLengthInPixels" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Non-integer length in pixels</problem_class>
+  <description>Float px values may render differently on different browsers</description>
+  <highlighted_element>9.5</highlighted_element>
+  <language>CSS</language>
+  <offset>206</offset>
+  <length>3</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/web/src/styles.css</file>
+  <line>1244</line>
+  <module>skydraft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/web/src/styles.css" />
+  <problem_class id="CssNonIntegerLengthInPixels" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Non-integer length in pixels</problem_class>
+  <description>Float px values may render differently on different browsers</description>
+  <highlighted_element>9.5</highlighted_element>
+  <language>CSS</language>
+  <offset>13</offset>
+  <length>3</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/web/src/styles.css</file>
+  <line>1295</line>
+  <module>skydraft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/web/src/styles.css" />
+  <problem_class id="CssNonIntegerLengthInPixels" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Non-integer length in pixels</problem_class>
+  <description>Float px values may render differently on different browsers</description>
+  <highlighted_element>8.5</highlighted_element>
+  <language>CSS</language>
+  <offset>51</offset>
+  <length>3</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/web/src/styles.css</file>
+  <line>1296</line>
+  <module>skydraft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/web/src/styles.css" />
+  <problem_class id="CssNonIntegerLengthInPixels" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Non-integer length in pixels</problem_class>
+  <description>Float px values may render differently on different browsers</description>
+  <highlighted_element>11.5</highlighted_element>
+  <language>CSS</language>
+  <offset>35</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/web/src/styles.css</file>
+  <line>1299</line>
+  <module>skydraft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/web/src/styles.css" />
+  <problem_class id="CssNonIntegerLengthInPixels" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Non-integer length in pixels</problem_class>
+  <description>Float px values may render differently on different browsers</description>
+  <highlighted_element>11.5</highlighted_element>
+  <language>CSS</language>
+  <offset>26</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/web/src/styles.css</file>
+  <line>1302</line>
+  <module>skydraft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/web/src/styles.css" />
+  <problem_class id="CssNonIntegerLengthInPixels" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Non-integer length in pixels</problem_class>
+  <description>Float px values may render differently on different browsers</description>
+  <highlighted_element>10.5</highlighted_element>
+  <language>CSS</language>
+  <offset>24</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/web/src/styles.css</file>
+  <line>1319</line>
+  <module>skydraft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/web/src/styles.css" />
+  <problem_class id="CssNonIntegerLengthInPixels" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Non-integer length in pixels</problem_class>
+  <description>Float px values may render differently on different browsers</description>
+  <highlighted_element>11.5</highlighted_element>
+  <language>CSS</language>
+  <offset>34</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/web/src/styles.css</file>
+  <line>1320</line>
+  <module>skydraft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/web/src/styles.css" />
+  <problem_class id="CssNonIntegerLengthInPixels" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Non-integer length in pixels</problem_class>
+  <description>Float px values may render differently on different browsers</description>
+  <highlighted_element>8.5</highlighted_element>
+  <language>CSS</language>
+  <offset>52</offset>
+  <length>3</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/web/src/styles.css</file>
+  <line>1323</line>
+  <module>skydraft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/web/src/styles.css" />
+  <problem_class id="CssNonIntegerLengthInPixels" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Non-integer length in pixels</problem_class>
+  <description>Float px values may render differently on different browsers</description>
+  <highlighted_element>7.5</highlighted_element>
+  <language>CSS</language>
+  <offset>49</offset>
+  <length>3</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/web/src/styles.css</file>
+  <line>1332</line>
+  <module>skydraft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/web/src/styles.css" />
+  <problem_class id="CssNonIntegerLengthInPixels" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Non-integer length in pixels</problem_class>
+  <description>Float px values may render differently on different browsers</description>
+  <highlighted_element>9.5</highlighted_element>
+  <language>CSS</language>
+  <offset>57</offset>
+  <length>3</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/web/src/styles.css</file>
+  <line>1341</line>
+  <module>skydraft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/web/src/styles.css" />
+  <problem_class id="CssNonIntegerLengthInPixels" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Non-integer length in pixels</problem_class>
+  <description>Float px values may render differently on different browsers</description>
+  <highlighted_element>10.5</highlighted_element>
+  <language>CSS</language>
+  <offset>30</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/web/src/styles.css</file>
+  <line>1343</line>
+  <module>skydraft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/web/src/styles.css" />
+  <problem_class id="CssNonIntegerLengthInPixels" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Non-integer length in pixels</problem_class>
+  <description>Float px values may render differently on different browsers</description>
+  <highlighted_element>11.5</highlighted_element>
+  <language>CSS</language>
+  <offset>143</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/web/src/styles.css</file>
+  <line>1345</line>
+  <module>skydraft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/web/src/styles.css" />
+  <problem_class id="CssNonIntegerLengthInPixels" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Non-integer length in pixels</problem_class>
+  <description>Float px values may render differently on different browsers</description>
+  <highlighted_element>10.5</highlighted_element>
+  <language>CSS</language>
+  <offset>64</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/web/src/styles.css</file>
+  <line>1353</line>
+  <module>skydraft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/web/src/styles.css" />
+  <problem_class id="CssNonIntegerLengthInPixels" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Non-integer length in pixels</problem_class>
+  <description>Float px values may render differently on different browsers</description>
+  <highlighted_element>11.5</highlighted_element>
+  <language>CSS</language>
+  <offset>13</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/web/src/styles.css</file>
+  <line>1358</line>
+  <module>skydraft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/web/src/styles.css" />
+  <problem_class id="CssNonIntegerLengthInPixels" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Non-integer length in pixels</problem_class>
+  <description>Float px values may render differently on different browsers</description>
+  <highlighted_element>10.5</highlighted_element>
+  <language>CSS</language>
+  <offset>58</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/web/src/styles.css</file>
+  <line>1361</line>
+  <module>skydraft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/web/src/styles.css" />
+  <problem_class id="CssNonIntegerLengthInPixels" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Non-integer length in pixels</problem_class>
+  <description>Float px values may render differently on different browsers</description>
+  <highlighted_element>11.5</highlighted_element>
+  <language>CSS</language>
+  <offset>22</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/web/src/styles.css</file>
+  <line>1370</line>
+  <module>skydraft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/web/src/styles.css" />
+  <problem_class id="CssNonIntegerLengthInPixels" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Non-integer length in pixels</problem_class>
+  <description>Float px values may render differently on different browsers</description>
+  <highlighted_element>8.5</highlighted_element>
+  <language>CSS</language>
+  <offset>51</offset>
+  <length>3</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/web/src/styles.css</file>
+  <line>1378</line>
+  <module>skydraft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/web/src/styles.css" />
+  <problem_class id="CssNonIntegerLengthInPixels" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Non-integer length in pixels</problem_class>
+  <description>Float px values may render differently on different browsers</description>
+  <highlighted_element>11.5</highlighted_element>
+  <language>CSS</language>
+  <offset>118</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/web/src/styles.css</file>
+  <line>1380</line>
+  <module>skydraft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/web/src/styles.css" />
+  <problem_class id="CssNonIntegerLengthInPixels" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Non-integer length in pixels</problem_class>
+  <description>Float px values may render differently on different browsers</description>
+  <highlighted_element>10.5</highlighted_element>
+  <language>CSS</language>
+  <offset>49</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/web/src/styles.css</file>
+  <line>1391</line>
+  <module>skydraft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/web/src/styles.css" />
+  <problem_class id="CssNonIntegerLengthInPixels" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Non-integer length in pixels</problem_class>
+  <description>Float px values may render differently on different browsers</description>
+  <highlighted_element>10.5</highlighted_element>
+  <language>CSS</language>
+  <offset>30</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/web/src/styles.css</file>
+  <line>1393</line>
+  <module>skydraft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/web/src/styles.css" />
+  <problem_class id="CssNonIntegerLengthInPixels" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Non-integer length in pixels</problem_class>
+  <description>Float px values may render differently on different browsers</description>
+  <highlighted_element>10.5</highlighted_element>
+  <language>CSS</language>
+  <offset>131</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/web/src/styles.css</file>
+  <line>1399</line>
+  <module>skydraft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/web/src/styles.css" />
+  <problem_class id="CssNonIntegerLengthInPixels" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Non-integer length in pixels</problem_class>
+  <description>Float px values may render differently on different browsers</description>
+  <highlighted_element>10.5</highlighted_element>
+  <language>CSS</language>
+  <offset>57</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/web/src/styles.css</file>
+  <line>1450</line>
+  <module>skydraft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/web/src/styles.css" />
+  <problem_class id="CssNonIntegerLengthInPixels" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Non-integer length in pixels</problem_class>
+  <description>Float px values may render differently on different browsers</description>
+  <highlighted_element>11.5</highlighted_element>
+  <language>CSS</language>
+  <offset>26</offset>
+  <length>4</length>
+</problem>
+</problems>

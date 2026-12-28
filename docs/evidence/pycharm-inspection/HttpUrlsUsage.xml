@@ -1,0 +1,14 @@
+<problems is_local_tool="true">
+<problem>
+  <file>file://$PROJECT_DIR$/skydraft/server.py</file>
+  <line>84</line>
+  <module>skydraft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/skydraft/server.py" />
+  <problem_class id="HttpUrlsUsage" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Link with unencrypted protocol</problem_class>
+  <description>HTTP links are not secure</description>
+  <highlighted_element>http://</highlighted_element>
+  <language>Python</language>
+  <offset>36</offset>
+  <length>7</length>
+</problem>
+</problems>

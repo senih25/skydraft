@@ -1,0 +1,86 @@
+<problems is_local_tool="true">
+<problem>
+  <file>file://$PROJECT_DIR$/skydraft/model.py</file>
+  <line>1</line>
+  <module>skydraft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/skydraft/model.py" />
+  <problem_class id="PyInterpreterInspection" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">An invalid interpreter</problem_class>
+  <description>No Python interpreter configured for the project</description>
+  <highlighted_element>&quot;&quot;&quot;Transparent draft-impact model (Elo prior + additive champion logistic regression). logit(P(blue...</highlighted_element>
+  <language>Python</language>
+  <offset>0</offset>
+  <length>6791</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/tests/test_pipeline.py</file>
+  <line>1</line>
+  <module>skydraft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/test_pipeline.py" />
+  <problem_class id="PyInterpreterInspection" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">An invalid interpreter</problem_class>
+  <description>No Python interpreter configured for the project</description>
+  <highlighted_element>&quot;&quot;&quot;Pipeline and synthetic-demo tests that run without the licensed GRID data.&quot;&quot;&quot; from __future__ im...</highlighted_element>
+  <language>Python</language>
+  <offset>0</offset>
+  <length>6746</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/skydraft/server.py</file>
+  <line>1</line>
+  <module>skydraft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/skydraft/server.py" />
+  <problem_class id="PyInterpreterInspection" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">An invalid interpreter</problem_class>
+  <description>No Python interpreter configured for the project</description>
+  <highlighted_element>&quot;&quot;&quot;Local server for the full GRID-powered SkyDraft build. Serves the built web app from ``web/dist`...</highlighted_element>
+  <language>Python</language>
+  <offset>0</offset>
+  <length>3677</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/skydraft/ingest.py</file>
+  <line>1</line>
+  <module>skydraft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/skydraft/ingest.py" />
+  <problem_class id="PyInterpreterInspection" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">An invalid interpreter</problem_class>
+  <description>No Python interpreter configured for the project</description>
+  <highlighted_element>&quot;&quot;&quot;Build the SkyDraft aggregate dataset from a local clone of the official GRID starter repo. Usage...</highlighted_element>
+  <language>Python</language>
+  <offset>0</offset>
+  <length>30352</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/skydraft/demo.py</file>
+  <line>1</line>
+  <module>skydraft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/skydraft/demo.py" />
+  <problem_class id="PyInterpreterInspection" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">An invalid interpreter</problem_class>
+  <description>No Python interpreter configured for the project</description>
+  <highlighted_element>&quot;&quot;&quot;Generate a deterministic, schema-identical synthetic dataset for the public demo. Why this exist...</highlighted_element>
+  <language>Python</language>
+  <offset>0</offset>
+  <length>25446</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/skydraft/roles.py</file>
+  <line>1</line>
+  <module>skydraft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/skydraft/roles.py" />
+  <problem_class id="PyInterpreterInspection" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">An invalid interpreter</problem_class>
+  <description>No Python interpreter configured for the project</description>
+  <highlighted_element>&quot;&quot;&quot;Primary role mapping for the League of Legends champions in the GRID 2025-2026 dataset. Roles ar...</highlighted_element>
+  <language>Python</language>
+  <offset>0</offset>
+  <length>3485</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/skydraft/__init__.py</file>
+  <line>1</line>
+  <module>skydraft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/skydraft/__init__.py" />
+  <problem_class id="PyInterpreterInspection" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">An invalid interpreter</problem_class>
+  <description>No Python interpreter configured for the project</description>
+  <highlighted_element>&quot;&quot;&quot;SkyDraft data pipeline and local server.&quot;&quot;&quot; __version__ = &quot;1.0.0&quot;</highlighted_element>
+  <language>Python</language>
+  <offset>0</offset>
+  <length>70</length>
+</problem>
+</problems>

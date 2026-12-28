@@ -1,0 +1,47 @@
+<problems is_local_tool="true">
+<problem>
+  <file>file://$PROJECT_DIR$/web/src/styles.css</file>
+  <line>731</line>
+  <module>skydraft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/web/src/styles.css" />
+  <problem_class id="CssUnresolvedCustomProperty" severity="ERROR" attribute_key="ERRORS_ATTRIBUTES">Unresolved custom property</problem_class>
+  <description>Cannot resolve &lt;code&gt;--accent&lt;/code&gt; custom property #loc</description>
+  <highlighted_element>--accent</highlighted_element>
+  <language>CSS</language>
+  <offset>18</offset>
+  <length>8</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/web/src/styles.css</file>
+  <line>734</line>
+  <module>skydraft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/web/src/styles.css" />
+  <problem_class id="CssUnresolvedCustomProperty" severity="ERROR" attribute_key="ERRORS_ATTRIBUTES">Unresolved custom property</problem_class>
+  <description>Cannot resolve &lt;code&gt;--accent&lt;/code&gt; custom property #loc</description>
+  <highlighted_element>--accent</highlighted_element>
+  <language>CSS</language>
+  <offset>86</offset>
+  <length>8</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/web/src/styles.css</file>
+  <line>735</line>
+  <module>skydraft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/web/src/styles.css" />
+  <problem_class id="CssUnresolvedCustomProperty" severity="ERROR" attribute_key="ERRORS_ATTRIBUTES">Unresolved custom property</problem_class>
+  <description>Cannot resolve &lt;code&gt;--accent&lt;/code&gt; custom property #loc</description>
+  <highlighted_element>--accent</highlighted_element>
+  <language>CSS</language>
+  <offset>75</offset>
+  <length>8</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/web/src/styles.css</file>
+  <line>1249</line>
+  <module>skydraft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/web/src/styles.css" />
+  <problem_class id="CssUnresolvedCustomProperty" severity="ERROR" attribute_key="ERRORS_ATTRIBUTES">Unresolved custom property</problem_class>
+  <description>Cannot resolve &lt;code&gt;--role-color&lt;/code&gt; custom property #loc</description>
+  <highlighted_element>--role-color</highlighted_element>
+  <language>CSS</language>
+  <offset>55</offset>
+  <length>12</length>
+</problem>
+</problems>

@@ -1,0 +1,531 @@
+<problems is_local_tool="true">
+<problem>
+  <file>file://$PROJECT_DIR$/web/src/styles.css</file>
+  <line>54</line>
+  <module>skydraft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/web/src/styles.css" />
+  <problem_class id="CssNoGenericFontName" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Missing generic font family name</problem_class>
+  <description>Font property font-family does not have generic default #loc</description>
+  <highlighted_element>font-family: var(--body)</highlighted_element>
+  <language>CSS</language>
+  <offset>2</offset>
+  <length>24</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/web/src/styles.css</file>
+  <line>67</line>
+  <module>skydraft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/web/src/styles.css" />
+  <problem_class id="CssNoGenericFontName" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Missing generic font family name</problem_class>
+  <description>Font property font-family does not have generic default #loc</description>
+  <highlighted_element>font-family: var(--display)</highlighted_element>
+  <language>CSS</language>
+  <offset>2</offset>
+  <length>27</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/web/src/styles.css</file>
+  <line>119</line>
+  <module>skydraft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/web/src/styles.css" />
+  <problem_class id="CssNoGenericFontName" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Missing generic font family name</problem_class>
+  <description>Font property font-family does not have generic default #loc</description>
+  <highlighted_element>font-family: var(--mono)</highlighted_element>
+  <language>CSS</language>
+  <offset>8</offset>
+  <length>24</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/web/src/styles.css</file>
+  <line>130</line>
+  <module>skydraft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/web/src/styles.css" />
+  <problem_class id="CssNoGenericFontName" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Missing generic font family name</problem_class>
+  <description>Font property font-family does not have generic default #loc</description>
+  <highlighted_element>font-family: var(--mono)</highlighted_element>
+  <language>CSS</language>
+  <offset>2</offset>
+  <length>24</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/web/src/styles.css</file>
+  <line>155</line>
+  <module>skydraft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/web/src/styles.css" />
+  <problem_class id="CssNoGenericFontName" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Missing generic font family name</problem_class>
+  <description>Font property font-family does not have generic default #loc</description>
+  <highlighted_element>font-family: var(--mono)</highlighted_element>
+  <language>CSS</language>
+  <offset>20</offset>
+  <length>24</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/web/src/styles.css</file>
+  <line>157</line>
+  <module>skydraft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/web/src/styles.css" />
+  <problem_class id="CssNoGenericFontName" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Missing generic font family name</problem_class>
+  <description>Font property font-family does not have generic default #loc</description>
+  <highlighted_element>font-family: var(--mono)</highlighted_element>
+  <language>CSS</language>
+  <offset>2</offset>
+  <length>24</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/web/src/styles.css</file>
+  <line>223</line>
+  <module>skydraft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/web/src/styles.css" />
+  <problem_class id="CssNoGenericFontName" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Missing generic font family name</problem_class>
+  <description>Font property font-family does not have generic default #loc</description>
+  <highlighted_element>font-family: var(--display)</highlighted_element>
+  <language>CSS</language>
+  <offset>2</offset>
+  <length>27</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/web/src/styles.css</file>
+  <line>232</line>
+  <module>skydraft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/web/src/styles.css" />
+  <problem_class id="CssNoGenericFontName" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Missing generic font family name</problem_class>
+  <description>Font property font-family does not have generic default #loc</description>
+  <highlighted_element>font-family: var(--mono)</highlighted_element>
+  <language>CSS</language>
+  <offset>2</offset>
+  <length>24</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/web/src/styles.css</file>
+  <line>272</line>
+  <module>skydraft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/web/src/styles.css" />
+  <problem_class id="CssNoGenericFontName" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Missing generic font family name</problem_class>
+  <description>Font property font-family does not have generic default #loc</description>
+  <highlighted_element>font-family: var(--mono)</highlighted_element>
+  <language>CSS</language>
+  <offset>2</offset>
+  <length>24</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/web/src/styles.css</file>
+  <line>298</line>
+  <module>skydraft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/web/src/styles.css" />
+  <problem_class id="CssNoGenericFontName" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Missing generic font family name</problem_class>
+  <description>Font property font-family does not have generic default #loc</description>
+  <highlighted_element>font-family: var(--display)</highlighted_element>
+  <language>CSS</language>
+  <offset>6</offset>
+  <length>27</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/web/src/styles.css</file>
+  <line>302</line>
+  <module>skydraft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/web/src/styles.css" />
+  <problem_class id="CssNoGenericFontName" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Missing generic font family name</problem_class>
+  <description>Font property font-family does not have generic default #loc</description>
+  <highlighted_element>font-family: var(--mono)</highlighted_element>
+  <language>CSS</language>
+  <offset>18</offset>
+  <length>24</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/web/src/styles.css</file>
+  <line>329</line>
+  <module>skydraft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/web/src/styles.css" />
+  <problem_class id="CssNoGenericFontName" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Missing generic font family name</problem_class>
+  <description>Font property font-family does not have generic default #loc</description>
+  <highlighted_element>font-family: var(--mono)</highlighted_element>
+  <language>CSS</language>
+  <offset>2</offset>
+  <length>24</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/web/src/styles.css</file>
+  <line>401</line>
+  <module>skydraft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/web/src/styles.css" />
+  <problem_class id="CssNoGenericFontName" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Missing generic font family name</problem_class>
+  <description>Font property font-family does not have generic default #loc</description>
+  <highlighted_element>font-family: var(--mono)</highlighted_element>
+  <language>CSS</language>
+  <offset>2</offset>
+  <length>24</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/web/src/styles.css</file>
+  <line>449</line>
+  <module>skydraft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/web/src/styles.css" />
+  <problem_class id="CssNoGenericFontName" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Missing generic font family name</problem_class>
+  <description>Font property font-family does not have generic default #loc</description>
+  <highlighted_element>font-family: var(--mono)</highlighted_element>
+  <language>CSS</language>
+  <offset>16</offset>
+  <length>24</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/web/src/styles.css</file>
+  <line>461</line>
+  <module>skydraft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/web/src/styles.css" />
+  <problem_class id="CssNoGenericFontName" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Missing generic font family name</problem_class>
+  <description>Font property font-family does not have generic default #loc</description>
+  <highlighted_element>font-family: var(--mono)</highlighted_element>
+  <language>CSS</language>
+  <offset>2</offset>
+  <length>24</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/web/src/styles.css</file>
+  <line>482</line>
+  <module>skydraft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/web/src/styles.css" />
+  <problem_class id="CssNoGenericFontName" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Missing generic font family name</problem_class>
+  <description>Font property font-family does not have generic default #loc</description>
+  <highlighted_element>font-family: var(--body)</highlighted_element>
+  <language>CSS</language>
+  <offset>2</offset>
+  <length>24</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/web/src/styles.css</file>
+  <line>547</line>
+  <module>skydraft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/web/src/styles.css" />
+  <problem_class id="CssNoGenericFontName" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Missing generic font family name</problem_class>
+  <description>Font property font-family does not have generic default #loc</description>
+  <highlighted_element>font-family: var(--mono)</highlighted_element>
+  <language>CSS</language>
+  <offset>2</offset>
+  <length>24</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/web/src/styles.css</file>
+  <line>590</line>
+  <module>skydraft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/web/src/styles.css" />
+  <problem_class id="CssNoGenericFontName" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Missing generic font family name</problem_class>
+  <description>Font property font-family does not have generic default #loc</description>
+  <highlighted_element>font-family: var(--display)</highlighted_element>
+  <language>CSS</language>
+  <offset>2</offset>
+  <length>27</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/web/src/styles.css</file>
+  <line>607</line>
+  <module>skydraft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/web/src/styles.css" />
+  <problem_class id="CssNoGenericFontName" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Missing generic font family name</problem_class>
+  <description>Font property font-family does not have generic default #loc</description>
+  <highlighted_element>font-family: var(--mono)</highlighted_element>
+  <language>CSS</language>
+  <offset>2</offset>
+  <length>24</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/web/src/styles.css</file>
+  <line>617</line>
+  <module>skydraft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/web/src/styles.css" />
+  <problem_class id="CssNoGenericFontName" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Missing generic font family name</problem_class>
+  <description>Font property font-family does not have generic default #loc</description>
+  <highlighted_element>font-family: var(--mono)</highlighted_element>
+  <language>CSS</language>
+  <offset>66</offset>
+  <length>24</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/web/src/styles.css</file>
+  <line>699</line>
+  <module>skydraft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/web/src/styles.css" />
+  <problem_class id="CssNoGenericFontName" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Missing generic font family name</problem_class>
+  <description>Font property font-family does not have generic default #loc</description>
+  <highlighted_element>font-family: var(--display)</highlighted_element>
+  <language>CSS</language>
+  <offset>12</offset>
+  <length>27</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/web/src/styles.css</file>
+  <line>739</line>
+  <module>skydraft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/web/src/styles.css" />
+  <problem_class id="CssNoGenericFontName" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Missing generic font family name</problem_class>
+  <description>Font property font-family does not have generic default #loc</description>
+  <highlighted_element>font-family: var(--mono)</highlighted_element>
+  <language>CSS</language>
+  <offset>15</offset>
+  <length>24</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/web/src/styles.css</file>
+  <line>784</line>
+  <module>skydraft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/web/src/styles.css" />
+  <problem_class id="CssNoGenericFontName" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Missing generic font family name</problem_class>
+  <description>Font property font-family does not have generic default #loc</description>
+  <highlighted_element>font-family: var(--mono)</highlighted_element>
+  <language>CSS</language>
+  <offset>2</offset>
+  <length>24</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/web/src/styles.css</file>
+  <line>860</line>
+  <module>skydraft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/web/src/styles.css" />
+  <problem_class id="CssNoGenericFontName" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Missing generic font family name</problem_class>
+  <description>Font property font-family does not have generic default #loc</description>
+  <highlighted_element>font-family: var(--display)</highlighted_element>
+  <language>CSS</language>
+  <offset>25</offset>
+  <length>27</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/web/src/styles.css</file>
+  <line>868</line>
+  <module>skydraft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/web/src/styles.css" />
+  <problem_class id="CssNoGenericFontName" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Missing generic font family name</problem_class>
+  <description>Font property font-family does not have generic default #loc</description>
+  <highlighted_element>font-family: var(--mono)</highlighted_element>
+  <language>CSS</language>
+  <offset>2</offset>
+  <length>24</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/web/src/styles.css</file>
+  <line>886</line>
+  <module>skydraft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/web/src/styles.css" />
+  <problem_class id="CssNoGenericFontName" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Missing generic font family name</problem_class>
+  <description>Font property font-family does not have generic default #loc</description>
+  <highlighted_element>font-family: var(--mono)</highlighted_element>
+  <language>CSS</language>
+  <offset>12</offset>
+  <length>24</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/web/src/styles.css</file>
+  <line>899</line>
+  <module>skydraft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/web/src/styles.css" />
+  <problem_class id="CssNoGenericFontName" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Missing generic font family name</problem_class>
+  <description>Font property font-family does not have generic default #loc</description>
+  <highlighted_element>font-family: var(--mono)</highlighted_element>
+  <language>CSS</language>
+  <offset>2</offset>
+  <length>24</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/web/src/styles.css</file>
+  <line>911</line>
+  <module>skydraft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/web/src/styles.css" />
+  <problem_class id="CssNoGenericFontName" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Missing generic font family name</problem_class>
+  <description>Font property font-family does not have generic default #loc</description>
+  <highlighted_element>font-family: var(--mono)</highlighted_element>
+  <language>CSS</language>
+  <offset>2</offset>
+  <length>24</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/web/src/styles.css</file>
+  <line>957</line>
+  <module>skydraft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/web/src/styles.css" />
+  <problem_class id="CssNoGenericFontName" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Missing generic font family name</problem_class>
+  <description>Font property font-family does not have generic default #loc</description>
+  <highlighted_element>font-family: var(--body)</highlighted_element>
+  <language>CSS</language>
+  <offset>41</offset>
+  <length>24</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/web/src/styles.css</file>
+  <line>971</line>
+  <module>skydraft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/web/src/styles.css" />
+  <problem_class id="CssNoGenericFontName" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Missing generic font family name</problem_class>
+  <description>Font property font-family does not have generic default #loc</description>
+  <highlighted_element>font-family: var(--mono)</highlighted_element>
+  <language>CSS</language>
+  <offset>36</offset>
+  <length>24</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/web/src/styles.css</file>
+  <line>1010</line>
+  <module>skydraft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/web/src/styles.css" />
+  <problem_class id="CssNoGenericFontName" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Missing generic font family name</problem_class>
+  <description>Font property font-family does not have generic default #loc</description>
+  <highlighted_element>font-family: var(--mono)</highlighted_element>
+  <language>CSS</language>
+  <offset>15</offset>
+  <length>24</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/web/src/styles.css</file>
+  <line>1022</line>
+  <module>skydraft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/web/src/styles.css" />
+  <problem_class id="CssNoGenericFontName" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Missing generic font family name</problem_class>
+  <description>Font property font-family does not have generic default #loc</description>
+  <highlighted_element>font-family: var(--mono)</highlighted_element>
+  <language>CSS</language>
+  <offset>15</offset>
+  <length>24</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/web/src/styles.css</file>
+  <line>1023</line>
+  <module>skydraft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/web/src/styles.css" />
+  <problem_class id="CssNoGenericFontName" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Missing generic font family name</problem_class>
+  <description>Font property font-family does not have generic default #loc</description>
+  <highlighted_element>font-family: var(--mono)</highlighted_element>
+  <language>CSS</language>
+  <offset>21</offset>
+  <length>24</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/web/src/styles.css</file>
+  <line>1028</line>
+  <module>skydraft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/web/src/styles.css" />
+  <problem_class id="CssNoGenericFontName" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Missing generic font family name</problem_class>
+  <description>Font property font-family does not have generic default #loc</description>
+  <highlighted_element>font-family: var(--display)</highlighted_element>
+  <language>CSS</language>
+  <offset>24</offset>
+  <length>27</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/web/src/styles.css</file>
+  <line>1104</line>
+  <module>skydraft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/web/src/styles.css" />
+  <problem_class id="CssNoGenericFontName" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Missing generic font family name</problem_class>
+  <description>Font property font-family does not have generic default #loc</description>
+  <highlighted_element>font-family: var(--display)</highlighted_element>
+  <language>CSS</language>
+  <offset>2</offset>
+  <length>27</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/web/src/styles.css</file>
+  <line>1133</line>
+  <module>skydraft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/web/src/styles.css" />
+  <problem_class id="CssNoGenericFontName" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Missing generic font family name</problem_class>
+  <description>Font property font-family does not have generic default #loc</description>
+  <highlighted_element>font-family: var(--mono)</highlighted_element>
+  <language>CSS</language>
+  <offset>2</offset>
+  <length>24</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/web/src/styles.css</file>
+  <line>1165</line>
+  <module>skydraft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/web/src/styles.css" />
+  <problem_class id="CssNoGenericFontName" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Missing generic font family name</problem_class>
+  <description>Font property font-family does not have generic default #loc</description>
+  <highlighted_element>font-family: var(--mono)</highlighted_element>
+  <language>CSS</language>
+  <offset>87</offset>
+  <length>24</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/web/src/styles.css</file>
+  <line>1184</line>
+  <module>skydraft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/web/src/styles.css" />
+  <problem_class id="CssNoGenericFontName" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Missing generic font family name</problem_class>
+  <description>Font property font-family does not have generic default #loc</description>
+  <highlighted_element>font-family: var(--mono)</highlighted_element>
+  <language>CSS</language>
+  <offset>14</offset>
+  <length>24</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/web/src/styles.css</file>
+  <line>1204</line>
+  <module>skydraft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/web/src/styles.css" />
+  <problem_class id="CssNoGenericFontName" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Missing generic font family name</problem_class>
+  <description>Font property font-family does not have generic default #loc</description>
+  <highlighted_element>font-family: var(--mono)</highlighted_element>
+  <language>CSS</language>
+  <offset>19</offset>
+  <length>24</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/web/src/styles.css</file>
+  <line>1243</line>
+  <module>skydraft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/web/src/styles.css" />
+  <problem_class id="CssNoGenericFontName" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Missing generic font family name</problem_class>
+  <description>Font property font-family does not have generic default #loc</description>
+  <highlighted_element>font-family: var(--mono)</highlighted_element>
+  <language>CSS</language>
+  <offset>2</offset>
+  <length>24</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/web/src/styles.css</file>
+  <line>1295</line>
+  <module>skydraft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/web/src/styles.css" />
+  <problem_class id="CssNoGenericFontName" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Missing generic font family name</problem_class>
+  <description>Font property font-family does not have generic default #loc</description>
+  <highlighted_element>font-family: var(--mono)</highlighted_element>
+  <language>CSS</language>
+  <offset>77</offset>
+  <length>24</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/web/src/styles.css</file>
+  <line>1323</line>
+  <module>skydraft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/web/src/styles.css" />
+  <problem_class id="CssNoGenericFontName" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Missing generic font family name</problem_class>
+  <description>Font property font-family does not have generic default #loc</description>
+  <highlighted_element>font-family: var(--mono)</highlighted_element>
+  <language>CSS</language>
+  <offset>12</offset>
+  <length>24</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/web/src/styles.css</file>
+  <line>1325</line>
+  <module>skydraft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/web/src/styles.css" />
+  <problem_class id="CssNoGenericFontName" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Missing generic font family name</problem_class>
+  <description>Font property font-family does not have generic default #loc</description>
+  <highlighted_element>font-family: var(--display)</highlighted_element>
+  <language>CSS</language>
+  <offset>19</offset>
+  <length>27</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/web/src/styles.css</file>
+  <line>1358</line>
+  <module>skydraft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/web/src/styles.css" />
+  <problem_class id="CssNoGenericFontName" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Missing generic font family name</problem_class>
+  <description>Font property font-family does not have generic default #loc</description>
+  <highlighted_element>font-family: var(--mono)</highlighted_element>
+  <language>CSS</language>
+  <offset>21</offset>
+  <length>24</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/web/src/styles.css</file>
+  <line>1370</line>
+  <module>skydraft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/web/src/styles.css" />
+  <problem_class id="CssNoGenericFontName" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Missing generic font family name</problem_class>
+  <description>Font property font-family does not have generic default #loc</description>
+  <highlighted_element>font-family: var(--mono)</highlighted_element>
+  <language>CSS</language>
+  <offset>14</offset>
+  <length>24</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/web/src/styles.css</file>
+  <line>1390</line>
+  <module>skydraft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/web/src/styles.css" />
+  <problem_class id="CssNoGenericFontName" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Missing generic font family name</problem_class>
+  <description>Font property font-family does not have generic default #loc</description>
+  <highlighted_element>font-family: var(--display)</highlighted_element>
+  <language>CSS</language>
+  <offset>24</offset>
+  <length>27</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/web/src/styles.css</file>
+  <line>1392</line>
+  <module>skydraft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/web/src/styles.css" />
+  <problem_class id="CssNoGenericFontName" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Missing generic font family name</problem_class>
+  <description>Font property font-family does not have generic default #loc</description>
+  <highlighted_element>font-family: var(--mono)</highlighted_element>
+  <language>CSS</language>
+  <offset>109</offset>
+  <length>24</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/web/src/styles.css</file>
+  <line>1399</line>
+  <module>skydraft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/web/src/styles.css" />
+  <problem_class id="CssNoGenericFontName" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Missing generic font family name</problem_class>
+  <description>Font property font-family does not have generic default #loc</description>
+  <highlighted_element>font-family: var(--mono)</highlighted_element>
+  <language>CSS</language>
+  <offset>20</offset>
+  <length>24</length>
+</problem>
+</problems>

@@ -1,0 +1,14 @@
+<problems is_local_tool="true">
+<problem>
+  <file>file://$PROJECT_DIR$/skydraft/demo.py</file>
+  <line>305</line>
+  <module>skydraft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/skydraft/demo.py" />
+  <problem_class id="PyUnusedLocalInspection" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">Unused local symbols</problem_class>
+  <description>Local variable 'base' value is not used</description>
+  <highlighted_element>base</highlighted_element>
+  <language>Python</language>
+  <offset>16</offset>
+  <length>4</length>
+</problem>
+</problems>

@@ -1,0 +1,47 @@
+<problems is_local_tool="true">
+<problem>
+  <file>file://$PROJECT_DIR$/skydraft/model.py</file>
+  <line>54</line>
+  <module>skydraft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/skydraft/model.py" />
+  <problem_class id="PyPep8NamingInspection" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">PEP 8 naming convention violation</problem_class>
+  <description>Variable in function should be lowercase</description>
+  <highlighted_element>X</highlighted_element>
+  <language>Python</language>
+  <offset>4</offset>
+  <length>1</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/skydraft/model.py</file>
+  <line>67</line>
+  <module>skydraft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/skydraft/model.py" />
+  <problem_class id="PyPep8NamingInspection" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">PEP 8 naming convention violation</problem_class>
+  <description>Argument name should be lowercase</description>
+  <highlighted_element>X: np.ndarray</highlighted_element>
+  <language>Python</language>
+  <offset>16</offset>
+  <length>13</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/skydraft/model.py</file>
+  <line>76</line>
+  <module>skydraft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/skydraft/model.py" />
+  <problem_class id="PyPep8NamingInspection" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">PEP 8 naming convention violation</problem_class>
+  <description>Variable in function should be lowercase</description>
+  <highlighted_element>H</highlighted_element>
+  <language>Python</language>
+  <offset>8</offset>
+  <length>1</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/skydraft/model.py</file>
+  <line>92</line>
+  <module>skydraft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/skydraft/model.py" />
+  <problem_class id="PyPep8NamingInspection" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">PEP 8 naming convention violation</problem_class>
+  <description>Variable in function should be lowercase</description>
+  <highlighted_element>X</highlighted_element>
+  <language>Python</language>
+  <offset>4</offset>
+  <length>1</length>
+</problem>
+</problems>

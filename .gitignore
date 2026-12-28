@@ -1,0 +1,35 @@
+# Licensed GRID extracts and caches — NEVER commit (data license)
+data/*
+!data/.gitkeep
+_scan_cache.json
+*.jsonl
+*.jsonl.zst
+*.zst
+*.csv
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+*.egg-info/
+
+# Web
+web/node_modules/
+web/dist/
+web/.vite/
+node_modules/
+
+# Local runtime / logs
+server.log
+demo_server.log
+*.pid
+*.log
+
+# Scratch assets
+docs/raw_shots/
+.pycharm-workspace/
+
+# TypeScript build info
+*.tsbuildinfo

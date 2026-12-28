@@ -1,0 +1,39 @@
+<problems is_local_tool="true">
+<problem>
+  <file>file://$PROJECT_DIR$/web/package.json</file>
+  <line>25</line>
+  <module>skydraft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/web/package.json" />
+  <problem_class id="VulnerableLibrariesLocal" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Vulnerable declared dependency</problem_class>
+  <description>&lt;html&gt;&lt;body&gt; Provides transitive vulnerable dependency npm:picomatch:4.0.7 &lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://www.mend.io/vulnerability-database/CVE-2026-112366?utm_source=Jetbrains&quot;&gt;CVE-2026-112366&lt;/a&gt; 7.5 Insufficient Information &lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://www.mend.io/vulnerability-database/CVE-2026-138148?utm_source=Jetbrains&quot;&gt;CVE-2026-138148&lt;/a&gt; 5.3 Insufficient Information &lt;/li&gt;&lt;/ul&gt; Results powered by &lt;a href=&quot;https://www.mend.io/jetbrains-lp/?utm_source=JetBrains&quot;&gt;Mend.io&lt;/a&gt;&lt;/body&gt; &lt;/html&gt;</description>
+  <highlighted_element>&quot;^7.1.3&quot;</highlighted_element>
+  <language>JSON</language>
+  <offset>12</offset>
+  <length>8</length>
+  <fingerprint sourcePackage="npm:picomatch:4.0.7" vulnerabilityIds="32288701-698c-4e6f-a8a0-c324810136d9,031e94bc-e4c8-4c1a-85e2-a5371436932c" />
+</problem><problem>
+  <file>file://$PROJECT_DIR$/web/package.json</file>
+  <line>26</line>
+  <module>skydraft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/web/package.json" />
+  <problem_class id="VulnerableLibrariesLocal" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Vulnerable declared dependency</problem_class>
+  <description>&lt;html&gt;&lt;body&gt; Dependency npm:vitest:3.2.7 is vulnerable &lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://www.mend.io/vulnerability-database/CVE-2026-84373?utm_source=Jetbrains&quot;&gt;CVE-2026-84373&lt;/a&gt; 5.9 Vitest: Path Traversal / Arbitrary File Read via @vitest/mocker Redirect Mock &lt;/li&gt;&lt;/ul&gt; Results powered by &lt;a href=&quot;https://www.mend.io/jetbrains-lp/?utm_source=JetBrains&quot;&gt;Mend.io&lt;/a&gt;&lt;/body&gt; &lt;/html&gt;</description>
+  <highlighted_element>&quot;^3.2.4&quot;</highlighted_element>
+  <language>JSON</language>
+  <offset>14</offset>
+  <length>8</length>
+  <fingerprint sourcePackage="npm:picomatch:4.0.7" vulnerabilityIds="32288701-698c-4e6f-a8a0-c324810136d9,031e94bc-e4c8-4c1a-85e2-a5371436932c" />
+</problem><problem>
+  <file>file://$PROJECT_DIR$/web/package.json</file>
+  <line>26</line>
+  <module>skydraft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/web/package.json" />
+  <problem_class id="VulnerableLibrariesLocal" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Vulnerable declared dependency</problem_class>
+  <description>&lt;html&gt;&lt;body&gt; Provides transitive vulnerable dependency npm:picomatch:4.0.7 &lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://www.mend.io/vulnerability-database/CVE-2026-112366?utm_source=Jetbrains&quot;&gt;CVE-2026-112366&lt;/a&gt; 7.5 Insufficient Information &lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://www.mend.io/vulnerability-database/CVE-2026-138148?utm_source=Jetbrains&quot;&gt;CVE-2026-138148&lt;/a&gt; 5.3 Insufficient Information &lt;/li&gt;&lt;/ul&gt; Results powered by &lt;a href=&quot;https://www.mend.io/jetbrains-lp/?utm_source=JetBrains&quot;&gt;Mend.io&lt;/a&gt;&lt;/body&gt; &lt;/html&gt;</description>
+  <highlighted_element>&quot;^3.2.4&quot;</highlighted_element>
+  <language>JSON</language>
+  <offset>14</offset>
+  <length>8</length>
+  <fingerprint sourcePackage="npm:picomatch:4.0.7" vulnerabilityIds="32288701-698c-4e6f-a8a0-c324810136d9,031e94bc-e4c8-4c1a-85e2-a5371436932c" />
+</problem>
+</problems>

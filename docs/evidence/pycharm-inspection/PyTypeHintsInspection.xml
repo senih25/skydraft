@@ -1,0 +1,94 @@
+<problems is_local_tool="true">
+<problem>
+  <file>file://$PROJECT_DIR$/skydraft/model.py</file>
+  <line>20</line>
+  <module>skydraft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/skydraft/model.py" />
+  <problem_class id="PyTypeHintsInspection" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Invalid type hints definitions and usages</problem_class>
+  <description>Type hint is invalid or refers to the expression which is not a correct type</description>
+  <highlighted_element>np.ndarray | float</highlighted_element>
+  <language>Python</language>
+  <offset>16</offset>
+  <length>18</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/skydraft/model.py</file>
+  <line>20</line>
+  <module>skydraft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/skydraft/model.py" />
+  <problem_class id="PyTypeHintsInspection" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Invalid type hints definitions and usages</problem_class>
+  <description>Type hint is invalid or refers to the expression which is not a correct type</description>
+  <highlighted_element>np.ndarray | float</highlighted_element>
+  <language>Python</language>
+  <offset>39</offset>
+  <length>18</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/skydraft/server.py</file>
+  <line>24</line>
+  <module>skydraft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/skydraft/server.py" />
+  <problem_class id="PyTypeHintsInspection" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Invalid type hints definitions and usages</problem_class>
+  <description>Type hint is invalid or refers to the expression which is not a correct type</description>
+  <highlighted_element>Path | None</highlighted_element>
+  <language>Python</language>
+  <offset>18</offset>
+  <length>11</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/skydraft/server.py</file>
+  <line>54</line>
+  <module>skydraft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/skydraft/server.py" />
+  <problem_class id="PyTypeHintsInspection" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Invalid type hints definitions and usages</problem_class>
+  <description>Type hint is invalid or refers to the expression which is not a correct type</description>
+  <highlighted_element>list[str] | None</highlighted_element>
+  <language>Python</language>
+  <offset>15</offset>
+  <length>16</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/skydraft/ingest.py</file>
+  <line>33</line>
+  <module>skydraft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/skydraft/ingest.py" />
+  <problem_class id="PyTypeHintsInspection" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Invalid type hints definitions and usages</problem_class>
+  <description>Type hint is invalid or refers to the expression which is not a correct type</description>
+  <highlighted_element>str | None</highlighted_element>
+  <language>Python</language>
+  <offset>27</offset>
+  <length>10</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/skydraft/ingest.py</file>
+  <line>671</line>
+  <module>skydraft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/skydraft/ingest.py" />
+  <problem_class id="PyTypeHintsInspection" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Invalid type hints definitions and usages</problem_class>
+  <description>Type hint is invalid or refers to the expression which is not a correct type</description>
+  <highlighted_element>dict[str, Any] | None</highlighted_element>
+  <language>Python</language>
+  <offset>44</offset>
+  <length>21</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/skydraft/ingest.py</file>
+  <line>684</line>
+  <module>skydraft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/skydraft/ingest.py" />
+  <problem_class id="PyTypeHintsInspection" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Invalid type hints definitions and usages</problem_class>
+  <description>Type hint is invalid or refers to the expression which is not a correct type</description>
+  <highlighted_element>list[str] | None</highlighted_element>
+  <language>Python</language>
+  <offset>15</offset>
+  <length>16</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/skydraft/demo.py</file>
+  <line>529</line>
+  <module>skydraft</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/skydraft/demo.py" />
+  <problem_class id="PyTypeHintsInspection" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Invalid type hints definitions and usages</problem_class>
+  <description>Type hint is invalid or refers to the expression which is not a correct type</description>
+  <highlighted_element>list[str] | None</highlighted_element>
+  <language>Python</language>
+  <offset>15</offset>
+  <length>16</length>
+</problem>
+</problems>

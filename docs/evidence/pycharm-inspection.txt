@@ -1,0 +1,54 @@
+PyCharm Community 2025.3 (build PY-253.28294.336) — SkyDraft inspection evidence
+Command: bin/inspect.bat <project> .idea/inspectionProfiles/Project_Default.xml <output> -v2
+Generated: 2026-12-28T20:48:17
+Profile: SkyDraft (PyUnresolvedReferences, PyUnusedLocal, PyPep8Naming, PyShadowingBuiltins, PyTypeChecker)
+Raw XML reports: docs/evidence/pycharm-inspection/*.xml
+
+Total findings: 177 across 18 inspection categories
+
+Breakdown by inspection:
+    72  CssNonIntegerLengthInPixels
+    48  CssNoGenericFontName
+     8  PyTypeHintsInspection
+     7  PyShadowingNamesInspection
+     7  PyInterpreterInspection
+     5  JSUnusedGlobalSymbols
+     4  PyPep8NamingInspection
+     4  DuplicatedCode
+     4  CssUnusedSymbol
+     4  CssUnresolvedCustomProperty
+     3  VulnerableLibrariesLocal
+     3  PyProtectedMemberInspection
+     2  HtmlUnknownTarget
+     2  CssOverwrittenProperties
+     1  PyUnusedLocalInspection
+     1  PyInconsistentReturnsInspection
+     1  HttpUrlsUsage
+     1  GrazieStyle
+
+Notes:
+- Python findings are limited to style/unused-code hints; no unresolved-reference or syntax errors in skydraft/.
+- CSS findings are stylistic (float px, generic font fallback, custom properties passed from React inline styles).
+- PyInterpreterInspection appears because the headless inspection run does not attach the IDE Python SDK;
+  tests were executed with the system Python 3.14 interpreter (pytest 10 passed) and vitest (11 passed).
+- Dependency advisory: transitive picomatch reported by JetBrains VulnerableLibrariesLocal; review before public deploy.
+
+Readable highlights (first matching problem per category):
+  [CssNoGenericFontName] web/src/styles.css:54 — Font property font-family does not have generic default #loc
+  [CssNonIntegerLengthInPixels] web/src/styles.css:121 — Float px values may render differently on different browsers
+  [CssOverwrittenProperties] web/src/styles.css:1075 — Property gap is overwritten #loc
+  [CssUnresolvedCustomProperty] web/src/styles.css:731 — Cannot resolve <code>--accent</code> custom property #loc
+  [CssUnusedSymbol] web/src/styles.css:408 — Selector dot is never used
+  [DuplicatedCode] skydraft/demo.py:408 — Duplicate code: lines 408-415
+  [GrazieStyle] skydraft/demo.py:5 — American English does not double '-l-' in suffixes
+  [HtmlUnknownTarget] web/index.html:12 — Cannot resolve directory 'src'
+  [HttpUrlsUsage] skydraft/server.py:84 — HTTP links are not secure
+  [JSUnusedGlobalSymbols] web/src/lib/data.ts:628 — Unused function seriesForTeam
+  [PyInconsistentReturnsInspection] skydraft/ingest.py:47 — Missing return statement on some paths
+  [PyInterpreterInspection] skydraft/model.py:1 — No Python interpreter configured for the project
+  [PyPep8NamingInspection] skydraft/model.py:54 — Variable in function should be lowercase
+  [PyProtectedMemberInspection] tests/test_pipeline.py:10 — Access to a protected member _macro_for_team of a module
+  [PyShadowingNamesInspection] skydraft/ingest.py:361 — Shadows name 'a' from outer scope
+  [PyTypeHintsInspection] skydraft/model.py:20 — Type hint is invalid or refers to the expression which is not a correct type
+  [PyUnusedLocalInspection] skydraft/demo.py:305 — Local variable 'base' value is not used
+  [VulnerableLibrariesLocal] web/package.json:25 — <html><body> Provides transitive vulnerable dependency npm:picomatch:4.0.7 <ul><li><a href="https://www.mend.io/vulnerability-database/CVE-2026-112366?utm_source=Jetbrains">CVE-202
