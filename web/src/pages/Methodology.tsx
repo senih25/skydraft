@@ -222,7 +222,7 @@ export function Methodology({ data, c9, opp, windowKey }: Props) {
           <ul className="method-list">
             <li><strong>PyCharm Community 2025.3</strong> was installed and used as the project IDE: project opened from <code>skydraft/</code>, interpreter configured, inspections run headlessly with <code>inspect.bat</code>, tests executed with the PyCharm run configuration, and the local server launched from the IDE.</li>
             <li>The committed <code>.idea/</code> folder contains the run configurations and inspection profile as evidence of IDE usage.</li>
-            <li>The inspection output is saved at <code>docs/evidence/pycharm-inspection.txt</code>; screenshots are in <code>docs/evidence/</code> and in the README (including <code>pycharm-open.png</code>, the project opened in PyCharm 2025.3).</li>
+            <li>The inspection summary is saved at <code>docs/evidence/pycharm-inspection.txt</code> and the raw XML reports are under <code>docs/evidence/pycharm-inspection/</code>.</li>
             <li><strong>AI workflow:</strong> an AI coding agent (OpenBot, running a DeepSeek-family model) paired with PyCharm for implementation, test authoring and review. It was not JetBrains Junie. Full honest breakdown: <code>AI_SHOWCASE.md</code>.</li>
           </ul>
         </section>

@@ -176,7 +176,6 @@ Calibration on out-of-fold predictions: 0–40% bin predicted 29.0% vs actual 31
 ## JetBrains tooling & AI workflow
 
 - **PyCharm Community 2025.3** was installed and used as the project IDE. The committed `.idea/` folder contains run configurations for `pytest`, GRID ingestion and the local server, plus the SkyDraft inspection profile. Headless inspection output and the readable summary are committed under `docs/evidence/pycharm-inspection/` and `docs/evidence/pycharm-inspection.txt`.
-![PyCharm project open](docs/evidence/pycharm-open.png)
 
 - **AI workflow (honest note):** an AI coding agent (OpenBot, running a DeepSeek-family model) accelerated implementation, test authoring, browser QA and documentation under human direction. It was **not** JetBrains Junie or JetBrains Air. See [AI_SHOWCASE.md](AI_SHOWCASE.md) for what AI did, what it got wrong, and how PyCharm's inspections and tests caught issues.
 
