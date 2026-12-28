@@ -8,6 +8,7 @@ SkyDraft turns official GRID League of Legends match data into a coach-ready pre
 
 | Link | |
 |---|---|
+| **Devpost submission** | https://devpost.com/software/skydraft-fearless-draft-command-center |
 | **Live demo** (synthetic dataset) | https://senih25.github.io/skydraft/ |
 | **Demo video** (YouTube, under 3 min, no voiceover) | https://youtu.be/BwS8U_dr4o8 |
 | **Real-data scouting report** (aggregated findings) | [docs/SCOUTING_REPORT.md](docs/SCOUTING_REPORT.md) |

@@ -1,0 +1,17 @@
+Devpost submission evidence
+===========================
+Recorded (UTC): 2026-12-28
+Hackathon: Cloud9 x JetBrains: Sky's The Limit Hackathon 2026
+Category: Category 2 (LoL) — Macro Scouting & Draft Management System
+Project: SkyDraft — Fearless Draft Command Center
+Project page: https://devpost.com/software/skydraft-fearless-draft-command-center
+Manage submissions page status (authenticated): Submitted
+Confirmation banner: "Project submitted! Continue to edit your project until the hackathon deadline: January 12, 2027 at 02:00pm EST."
+Live demo (labelled synthetic dataset): https://senih25.github.io/skydraft/
+Code repository (MIT): https://github.com/senih25/skydraft
+Demo video (public YouTube, 2:32, silent): https://youtu.be/BwS8U_dr4o8
+Bonus Prize submission: Yes — https://github.com/senih25/skydraft/blob/main/AI_SHOWCASE.md
+JetBrains tool selected: PyCharm (Community 2025.3)
+Junie used: No
+JetBrains Air used: No
+Team: Senih Bayankulu (solo)
