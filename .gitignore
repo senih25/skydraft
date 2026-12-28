@@ -33,3 +33,6 @@ docs/raw_shots/
 
 # TypeScript build info
 *.tsbuildinfo
+
+# Raw Playwright screen recordings
+docs/demo/raw/

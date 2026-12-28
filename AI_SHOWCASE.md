@@ -2,6 +2,8 @@
 
 *Bonus Prize: Best AI-Powered Workflow Story — SkyDraft, Cloud9 x JetBrains: Sky's The Limit Hackathon 2026.*
 
+**Demo video:** https://youtu.be/BwS8U_dr4o8 · **Live demo:** https://senih25.github.io/skydraft/ · **Code:** https://github.com/senih25/skydraft
+
 ## Honest tool disclosure
 
 - **JetBrains tool used:** PyCharm Community 2025.3 (build PY-253.28294.336), installed for this project.

@@ -240,6 +240,9 @@ export function Methodology({ data, c9, opp, windowKey }: Props) {
             <li><strong>Synthetic public demo:</strong> numbers on the GitHub Pages build are generated to mirror the schema and are clearly labelled. Real GRID aggregates appear only in the local run, video and scouting report.</li>
           </ul>
           <div className="repo-links">
+            <a className="btn btn-secondary btn-sm" href="https://youtu.be/BwS8U_dr4o8" target="_blank" rel="noreferrer">
+              Demo video (YouTube) <IconExternal size={14} />
+            </a>
             <a className="btn btn-secondary btn-sm" href="https://github.com/senih25/skydraft" target="_blank" rel="noreferrer">
               GitHub repository <IconExternal size={14} />
             </a>
