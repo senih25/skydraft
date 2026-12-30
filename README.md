@@ -40,6 +40,15 @@ SkyDraft puts all three on one screen, every number carrying its sample size. Th
 | **Macro Lab** | Radar fingerprint, six percentile-backed metric cards, 14-row objective control matrix, and recent-game objective log. |
 | **Methodology** | Dataset snapshot, leak-free model validation, calibration chart, coefficient contribution table, pipeline steps, license notes, limits and JetBrains tooling evidence. |
 
+### 60-second judge tour (public synthetic demo)
+
+1. Open https://senih25.github.io/skydraft/ — the top bar, sidebar and banner all mark the data as **Synthetic demo**.
+2. **Command Center:** read the auto-generated scout brief and the macro fingerprint against the league baseline.
+3. **Draft Room:** lock a game, advance to Game 2, and try to pick a champion already picked in Game 1 — the Fearless ledger rejects it.
+4. **Scout Report:** inspect the ban-priority board and sample sizes; then try the counter cards.
+5. **Macro Lab → Methodology:** see the objective matrix, model validation and calibration, and the limits of each claim.
+6. **Video (2:32, silent, captioned):** https://youtu.be/BwS8U_dr4o8 — shows the local GRID-powered build, because the licence allows only aggregates and a synthetic demo in public.
+
 ### Screenshots (local build with official GRID data)
 
 | Draft Room | Scout Report |
