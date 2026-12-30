@@ -1,10 +1,12 @@
 import { describe, expect, it } from 'vitest';
 import {
   DRAFT_ORDER,
+  MAX_GAMES,
   advanceGame,
   applyAction,
   isChampionAvailable,
   isGameComplete,
+  isSeriesComplete,
   resetGame,
   resetSeries,
   slotForStep,
@@ -38,12 +40,12 @@ describe('Fearless draft order', () => {
   it('matches the standard LoL side pattern verified against GRID feeds', () => {
     const pattern = DRAFT_ORDER.map((s) => `${s.side[0]}${s.type[0]}`).join(',');
     expect(pattern).toBe(
-      'bb,bb'.length ? [
+      [
         'bb', 'rb', 'bb', 'rb', 'bb', 'rb',
         'bp', 'rp', 'rp', 'bp', 'bp', 'rp',
         'rb', 'bb', 'rb', 'bb',
         'rp', 'bp', 'bp', 'rp',
-      ].join(',') : '',
+      ].join(','),
     );
   });
 
@@ -138,5 +140,41 @@ describe('series progression', () => {
     expect(g2.priorGames.map((p) => p.game)).toEqual([1, 2]);
     expect(resetGame(g2)).toEqual({ ...g2, actions: [] });
     expect(resetSeries()).toEqual({ actions: [], priorPicks: [], priorGames: [] });
+  });
+
+  it('ends a Best-of-5 series after Game 5 instead of starting a Game 6', () => {
+    expect(MAX_GAMES).toBe(5);
+    let state = empty;
+    for (let game = 1; game <= 4; game += 1) {
+      const res = advanceGame(fillDraft(state, `G${game}-`), game);
+      expect(res.ok).toBe(true);
+      state = res.state!;
+    }
+    expect(state.priorPicks).toHaveLength(40);
+    expect(state.priorGames.map((g) => g.game)).toEqual([1, 2, 3, 4]);
+
+    const game5 = fillDraft(state, 'G5-');
+    expect(isGameComplete(game5)).toBe(true);
+    expect(isSeriesComplete(game5, 5)).toBe(true);
+    expect(isSeriesComplete(fillDraft(empty, 'G4-'), 4)).toBe(false);
+    expect(isSeriesComplete(fillTo(19), 5)).toBe(false);
+
+    const blocked = advanceGame(game5, 5);
+    expect(blocked.ok).toBe(false);
+    expect(blocked.error).toContain('Best-of-5');
+  });
+
+  it('keeps all 40 earlier-game picks Fearless-banned in Game 5', () => {
+    let state = empty;
+    for (let game = 1; game <= 4; game += 1) {
+      state = advanceGame(fillDraft(state, `G${game}-`), game).state!;
+    }
+    for (let game = 1; game <= 4; game += 1) {
+      const repeat = applyAction(state, `G${game}-6`, 'Mid');
+      expect(repeat.ok).toBe(false);
+      expect(repeat.error).toContain('Fearless');
+    }
+    const fresh = applyAction(state, 'G5-Fresh', 'Mid');
+    expect(fresh.ok).toBe(true);
   });
 });

@@ -1,5 +1,8 @@
 import type { ActionType, Champion, DraftAction, DraftSlot, DraftState, Side } from '../types';
 
+/** A Fearless Draft series is a Best-of-5: at most five games, each with its own 20-slot draft. */
+export const MAX_GAMES = 5;
+
 /**
  * Standard professional League of Legends draft order (verified against every complete
  * draft in the GRID 2025-2026 corpus: 20 actions = 10 bans + 10 picks).
@@ -107,6 +110,9 @@ export function isGameComplete(state: DraftState): boolean {
  * Draft, champions picked in any previous game of the series are globally banned.
  */
 export function advanceGame(state: DraftState, currentGame: number): ApplyResult {
+  if (currentGame >= MAX_GAMES) {
+    return { ok: false, error: `Game ${MAX_GAMES} is the last game of a Best-of-5 series. Reset the series to start again.` };
+  }
   if (!isGameComplete(state)) {
     return { ok: false, error: 'Finish all 10 bans and 10 picks before advancing.' };
   }
@@ -123,6 +129,11 @@ export function advanceGame(state: DraftState, currentGame: number): ApplyResult
 
 export function resetSeries(): DraftState {
   return { actions: [], priorPicks: [], priorGames: [] };
+}
+
+/** True when Game 5 is fully drafted; there is no Game 6 in a Best-of-5 series. */
+export function isSeriesComplete(state: DraftState, currentGame: number): boolean {
+  return currentGame >= MAX_GAMES && isGameComplete(state);
 }
 
 export function picksForSide(actions: DraftAction[], side: Side): DraftAction[] {

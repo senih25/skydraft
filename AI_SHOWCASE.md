@@ -6,9 +6,10 @@
 
 ## Honest tool disclosure
 
-- **JetBrains tool used:** PyCharm Community 2025.3 (build PY-253.28294.336), installed for this project.
-- **AI tool used:** OpenBot AI coding agent running a DeepSeek-family model in the local workspace, directed by the project owner.
-- **Not used:** JetBrains Junie and JetBrains Air. This story is about **PyCharm + a third-party AI coding agent**, and it is written that way on purpose.
+**Timeline matters here, so it is stated plainly:**
+
+- **Original build (submitted 29 Dec 2026):** PyCharm Community 2025.3 (build PY-253.28294.336) was the IDE used for project setup, run configurations and headless inspection. The AI coding agent was OpenBot (a DeepSeek-family model) in the local workspace, directed by the project owner. JetBrains Junie and JetBrains Air were **not** used during that first build.
+- **Post-submission hardening (30 Dec 2026, before the final deadline):** the Cloud9 x JetBrains hackathon codes were redeemed on the student JetBrains Account for All Products Pack and JetBrains AI Ultimate (2 months, no payment method stored). **Junie CLI 26.12.2** was then used in headless JSON mode (model `gemini-3-flash-preview`, logged in with the JetBrains Account) to review the Best-of-5 boundary and browser-persistence changes. Its review flagged two real gaps: the series did not stop when a team reached 3 wins, and the localStorage restore validated arrays but not action objects. Both were fixed; see [Post-submission hardening](#post-submission-hardening-with-junie-cli-30-dec-2026). **JetBrains Air was not used.**
 
 ## The challenge
 
@@ -27,7 +28,7 @@ Build a complete, working Category 2 coaching platform in one focused build wind
 | Data archaeology | Read GRID `README.md` and `AGENTS.md`, inspected feed envelopes, found `draftActions`, final `seriesState` fields and objective `completedFirst` flags, verified 20-action draft order on real games | Human set the license boundary: raw data outside repo, `data/` gitignored, synthetic demo for public pages |
 | Pipeline | Wrote `skydraft/ingest.py` (stream zstd, merge full states, Fearless ledger, timeline, macro), `model.py`, `demo.py`, `report.py` | PyCharm inspection profile + `inspect.bat` run headlessly; `.idea/` run configurations for pytest, ingest, server committed |
 | Product UI | Wrote `web/src/lib/draft.ts` with the Fearless engine, `data.ts` aggregations/insights, five React pages and ~1,500 lines of CSS; self-hosted fonts | Human set product direction: no voiceover, evidence next to every claim, coach-first plain language |
-| Validation | Wrote and ran 10 pytest tests and 11 vitest tests; drove Playwright Chromium through all pages at 1440/1280/390 px; caught layout overflow and a role-assignment bug | PyCharm inspections found Python/JS/CSS hygiene items that were fixed before submission |
+| Validation | Wrote and ran 10 pytest tests and 11 vitest tests (13 after the post-submission hardening); drove Playwright Chromium through all pages at 1440/1280/390 px; caught layout overflow and a role-assignment bug | PyCharm inspections found Python/JS/CSS hygiene items that were fixed before submission; Junie CLI reviewed the late Best-of-5/persistence change |
 | Launch assets | Generated `SCOUTING_REPORT.md` from real GRID aggregates, built the synthetic Pages dataset, recorded a scripted silent demo with Playwright + ffmpeg | Owner reviewed the scorecard, account usage and approved public submission |
 
 Total: **8 Python files (~2,100 lines) and 15 web source files (~5,650 lines)** including tests and styling.
@@ -64,11 +65,22 @@ The AI did not decide the boundary conditions. The project owner:
 - prohibited paid services, account-setting changes and spam;
 - reviewed the model metrics, test runs and final Devpost answers before the submission was sent.
 
+## Post-submission hardening with Junie CLI (30 Dec 2026)
+
+After the Devpost submission was already complete (5/5 steps, 14 days before the final deadline), the draft engine was hardened for real Best-of-5 use:
+
+- Added a hard `MAX_GAMES = 5` guard in `advanceGame` so a Game 5 draft cannot open a Game 6, plus an `isSeriesComplete` helper.
+- Added local-only draft persistence (`localStorage`, key `skydraft.series.v1`) so a refresh does not lose an in-progress series; restore validates every action and prior-game entry and falls back to a fresh draft on malformed storage.
+- Ended the series early when either side reaches 3 wins, and showed a series-complete banner instead of a lock button.
+- Extended Vitest from 11 to 13 tests (Bo5 boundary, 40 Fearless bans retained in Game 5) and verified the full flow in headless Chromium: Game 1→2 ledger, reload restore, Game 5 end, 3-0 early end and corrupt-storage recovery.
+
+**What Junie actually contributed:** in a read-only headless review it confirmed the Game 5/6 boundary and caught that (a) a 3-0 score did not end the series, (b) stored action objects were not shape-validated, and (c) Game 5 picks do not enter `priorGames` (correct for a Best-of-5, since no Game 6 exists). The first two findings were fixed and re-tested; the third was kept as designed. This is a small, honest late-stage usage, not a claim that Junie built the original project.
+
 ## Reproduce the checks
 
 ```bash
 python -m pytest -q                              # 10 passed
-cd web && npm test                               # 11 passed
+cd web && npm test                               # 13 passed
 cd web && npx tsc -b && npm run build            # clean production build
 # inspect with PyCharm:
 #   <PyCharm>/bin/inspect.bat <project> .idea/inspectionProfiles/Project_Default.xml <outdir> -v2

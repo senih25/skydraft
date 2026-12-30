@@ -2,11 +2,13 @@ import { useEffect, useMemo, useState } from 'react';
 import type { Dataset, DraftAction, DraftState, Route, Side, Team, WindowKey } from '../types';
 import {
   DRAFT_ORDER,
+  MAX_GAMES,
   advanceGame,
   applyAction,
   bansForSide,
   isChampionAvailable,
   isGameComplete,
+  isSeriesComplete,
   missingRole,
   picksForSide,
   resetGame,
@@ -73,12 +75,96 @@ function roleShort(role: string): string {
   return role === 'Support' ? 'SUP' : role === 'Jungle' ? 'JGL' : role.toUpperCase();
 }
 
+const STORAGE_KEY = 'skydraft.series.v1';
+
+interface StoredSeries {
+  state: DraftState;
+  currentGame: number;
+  c9Side: Side;
+  c9Score: number;
+  oppScore: number;
+}
+
+function isSide(value: unknown): value is Side {
+  return value === 'blue' || value === 'red';
+}
+
+/** Restore a draft that was in progress in this browser. Never throws on corrupted storage. */
+function loadSeries(): StoredSeries | null {
+  try {
+    const raw = window.localStorage.getItem(STORAGE_KEY);
+    if (!raw) return null;
+    const data = JSON.parse(raw) as Partial<StoredSeries>;
+    const state = data.state;
+    if (
+      !state ||
+      !Array.isArray(state.actions) ||
+      !Array.isArray(state.priorPicks) ||
+      !Array.isArray(state.priorGames)
+    ) {
+      return null;
+    }
+    const validAction = (a: unknown): a is DraftAction => {
+      if (!a || typeof a !== 'object') return false;
+      const x = a as Partial<DraftAction>;
+      return (
+        typeof x.seq === 'number' &&
+        Number.isInteger(x.seq) &&
+        x.seq >= 1 &&
+        x.seq <= 20 &&
+        (x.type === 'ban' || x.type === 'pick') &&
+        isSide(x.side) &&
+        typeof x.champ === 'string' &&
+        x.champ.length > 0
+      );
+    };
+    const validPriorGame = (g: unknown): g is DraftState['priorGames'][number] => {
+      if (!g || typeof g !== 'object') return false;
+      const x = g as Partial<DraftState['priorGames'][number]>;
+      return (
+        typeof x.game === 'number' &&
+        Number.isInteger(x.game) &&
+        x.game >= 1 &&
+        x.game <= MAX_GAMES &&
+        Array.isArray(x.picks) &&
+        x.picks.every((p) => typeof p === 'string')
+      );
+    };
+    if (
+      !state.actions.every(validAction) ||
+      !state.priorPicks.every((p) => typeof p === 'string') ||
+      !state.priorGames.every(validPriorGame)
+    ) {
+      return null;
+    }
+    const game = Number(data.currentGame);
+    if (!Number.isInteger(game) || game < 1 || game > MAX_GAMES) return null;
+    if (!isSide(data.c9Side)) return null;
+    const safeScore = (v: unknown): number =>
+      typeof v === 'number' && Number.isInteger(v) && v >= 0 && v <= 3 ? v : 0;
+    return {
+      state: {
+        actions: state.actions as DraftAction[],
+        priorPicks: state.priorPicks as string[],
+        priorGames: state.priorGames as DraftState['priorGames'],
+      },
+      currentGame: game,
+      c9Side: data.c9Side,
+      c9Score: safeScore(data.c9Score),
+      oppScore: safeScore(data.oppScore),
+    };
+  } catch {
+    return null;
+  }
+}
+
 export function DraftRoom({ data, c9, opp, windowKey, navigate }: Props) {
-  const [state, setState] = useState<DraftState>({ actions: [], priorPicks: [], priorGames: [] });
-  const [currentGame, setCurrentGame] = useState(1);
-  const [c9Side, setC9Side] = useState<Side>('blue');
-  const [c9Score, setC9Score] = useState(0);
-  const [oppScore, setOppScore] = useState(0);
+  const [restored] = useState(loadSeries);
+  const [state, setState] = useState<DraftState>(restored?.state ?? { actions: [], priorPicks: [], priorGames: [] });
+  const [currentGame, setCurrentGame] = useState(restored?.currentGame ?? 1);
+  const [c9Side, setC9Side] = useState<Side>(restored?.c9Side ?? 'blue');
+  const [c9Score, setC9Score] = useState(restored?.c9Score ?? 0);
+  const [oppScore, setOppScore] = useState(restored?.oppScore ?? 0);
   const [roleFilter, setRoleFilter] = useState('All');
   const [query, setQuery] = useState('');
   const [sortMode, setSortMode] = useState<'presence' | 'name'>('presence');
@@ -90,12 +176,25 @@ export function DraftRoom({ data, c9, opp, windowKey, navigate }: Props) {
     return () => window.clearTimeout(t);
   }, [toast]);
 
+  // Keep the in-progress series in this browser only (no network, no GRID data) so a refresh does not lose a draft.
+  useEffect(() => {
+    try {
+      const payload: StoredSeries = { state, currentGame, c9Side, c9Score, oppScore };
+      window.localStorage.setItem(STORAGE_KEY, JSON.stringify(payload));
+    } catch {
+      // Private mode or full storage: the draft still works in memory.
+    }
+  }, [state, currentGame, c9Side, c9Score, oppScore]);
+
   const blueId = c9Side === 'blue' ? c9.id : opp.id;
   const redId = c9Side === 'red' ? c9.id : opp.id;
   const teamForSide = (side: Side): Team => (side === 'blue' ? (c9Side === 'blue' ? c9 : opp) : c9Side === 'red' ? c9 : opp);
 
   const slot = slotForStep(state.actions);
   const complete = isGameComplete(state);
+  const seriesDone = isSeriesComplete(state, currentGame);
+  const seriesWinner = c9Score >= 3 ? c9.name : oppScore >= 3 ? opp.name : null;
+  const seriesOver = seriesDone || seriesWinner !== null;
   const unavailable = useMemo(() => unavailableSet(state), [state]);
   const prob = draftProbability(data.model, blueId, redId, state.actions);
   const c9WinProb = c9Side === 'blue' ? prob.pBlue : 1 - prob.pBlue;
@@ -215,8 +314,8 @@ export function DraftRoom({ data, c9, opp, windowKey, navigate }: Props) {
     }
     const removed = state.actions.filter((a) => a.type === 'pick').length;
     setState(result.state);
-    setCurrentGame((g) => Math.min(5, g + 1));
-    setToast(`Game ${Math.min(5, currentGame + 1)} ready. ${removed} picks added to the Fearless ban pool.`);
+    setCurrentGame((g) => Math.min(MAX_GAMES, g + 1));
+    setToast(`Game ${Math.min(MAX_GAMES, currentGame + 1)} ready. ${removed} picks added to the Fearless ban pool.`);
   };
 
   const autoComplete = () => {
@@ -468,17 +567,32 @@ export function DraftRoom({ data, c9, opp, windowKey, navigate }: Props) {
 
           <div className="board-foot">
             {complete ? (
-              <div className="complete-banner">
-                <div>
-                  <strong>Game {currentGame} draft is complete.</strong>
-                  <span className="muted small">
-                    Lock the game to move all 10 picks into the Fearless ban pool for Game {Math.min(5, currentGame + 1)}.
-                  </span>
+              seriesOver ? (
+                <div className="complete-banner">
+                  <div>
+                    <strong>
+                      {seriesWinner
+                        ? `Series complete — ${seriesWinner} wins ${c9Score}-${oppScore}.`
+                        : `Series complete — Game ${MAX_GAMES} is locked.`}
+                    </strong>
+                    <span className="muted small">
+                      Export the final sheet or reset the series to start a new one.
+                    </span>
+                  </div>
                 </div>
-                <button className="btn btn-primary btn-sm" onClick={handleAdvance} disabled={currentGame >= 5}>
-                  <IconLock size={15} /> Lock game &amp; advance <IconArrow size={15} />
-                </button>
-              </div>
+              ) : (
+                <div className="complete-banner">
+                  <div>
+                    <strong>Game {currentGame} draft is complete.</strong>
+                    <span className="muted small">
+                      Lock the game to move all 10 picks into the Fearless ban pool for Game {Math.min(MAX_GAMES, currentGame + 1)}.
+                    </span>
+                  </div>
+                  <button className="btn btn-primary btn-sm" onClick={handleAdvance}>
+                    <IconLock size={15} /> Lock game &amp; advance <IconArrow size={15} />
+                  </button>
+                </div>
+              )
             ) : (
               <div className="board-hint">
                 <IconInfo size={15} />
@@ -692,12 +806,18 @@ export function DraftRoom({ data, c9, opp, windowKey, navigate }: Props) {
                   Historical frequency, not a prescription. Click a row to place that champion on the board.
                 </p>
               </>
+            ) : seriesOver ? (
+              <div className="complete-side">
+                <IconCheck size={26} />
+                <p>{seriesWinner ? `${seriesWinner} has won the series.` : `Best-of-${MAX_GAMES} series complete.`}</p>
+                <span className="muted small">Export the final sheet or reset the series for a new opponent.</span>
+              </div>
             ) : (
               <div className="complete-side">
                 <IconCheck size={26} />
                 <p>All 20 slots are filled.</p>
                 <span className="muted small">Lock the game to carry these 10 picks into the next game&apos;s Fearless pool.</span>
-                <button className="btn btn-primary btn-sm" onClick={handleAdvance} disabled={currentGame >= 5}>
+                <button className="btn btn-primary btn-sm" onClick={handleAdvance}>
                   <IconLock size={15} /> Lock game &amp; advance
                 </button>
               </div>

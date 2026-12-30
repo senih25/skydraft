@@ -35,7 +35,7 @@ SkyDraft puts all three on one screen, every number carrying its sample size. Th
 | Surface | What a coach gets |
 |---|---|
 | **Command Center** | Match-prep dossier: auto-generated scout brief (ban priority, Fearless pressure, macro lever, side edge), model prior for C9 on blue/red, macro fingerprint vs league average, recent series form and head-to-head. |
-| **Fearless Draft Room** | Full 20-slot LoL draft organizer (10 bans + 10 picks) with the standard pro order verified against all 1,697 GRID games. Fearless ledger carries picks across games; pool counter shows full / removed / available; role-need hint, search, role filters, opponent tendency suggestions, undo/reset, auto-complete, plain-text export, and a live win lean with an additive breakdown. |
+| **Fearless Draft Room** | Full 20-slot LoL draft organizer (10 bans + 10 picks) with the standard pro order verified against all 1,697 GRID games. Fearless ledger carries picks across games; pool counter shows full / removed / available; role-need hint, search, role filters, opponent tendency suggestions, undo/reset, auto-complete, plain-text export, and a live win lean with an additive breakdown. A Best-of-5 series ends at Game 5 or when a team reaches 3 wins, and the in-progress series is saved locally in the browser so a refresh does not lose the draft. |
 | **Scout Report** | Opponent champion pool table (picks, pick %, W–L, win rate, first picks, respect bans, swing), ban priority board with transparent score, game-by-game Fearless shift and pool pressure, and three data-backed counter cards. |
 | **Macro Lab** | Radar fingerprint, six percentile-backed metric cards, 14-row objective control matrix, and recent-game objective log. |
 | **Methodology** | Dataset snapshot, leak-free model validation, calibration chart, coefficient contribution table, pipeline steps, license notes, limits and JetBrains tooling evidence. |
@@ -101,7 +101,7 @@ python -m pytest -q            # 10 passed (pipeline, demo schema, Fearless rule
 ```bash
 cd web
 npm install
-npm test                       # 11 passed (Fearless draft engine: order, bans, carry-over, resets)
+npm test                       # 13 passed (Fearless draft engine: order, bans, carry-over, resets, Best-of-5 boundary)
 npm run build                  # outputs web/dist (includes the synthetic demo dataset)
 cd ..
 ```
@@ -181,16 +181,16 @@ Calibration on out-of-fold predictions: 0–40% bin predicted 29.0% vs actual 31
 | Suite | Command | Result |
 |---|---|---|
 | Python pipeline & demo | `python -m pytest -q` | **10 passed** |
-| Fearless draft engine | `cd web && npm test` | **11 passed** |
-| Type check + production build | `cd web && npm run build` | **passed** (tsc + Vite, 322 kB JS / 58 kB CSS, fonts self-hosted) |
-| Headless browser audit | Playwright Chromium, 1440/1280/390 px | no console errors, no horizontal overflow, Draft Room auto-complete → lock & advance verified |
+| Fearless draft engine | `cd web && npm test` | **13 passed** |
+| Type check + production build | `cd web && npm run build` | **passed** (tsc + Vite, 325 kB JS / 58 kB CSS, fonts self-hosted) |
+| Headless browser audit | Playwright Chromium, 1440/1280/390 px | no console errors, no horizontal overflow; Draft Room auto-complete → lock & advance, reload persistence, Game 5 end-of-series and malformed-storage recovery verified |
 | PyCharm inspection | `bin/inspect.bat <project> .idea/inspectionProfiles/Project_Default.xml <out> -v2` | completed; raw XML + summary in `docs/evidence/` |
 
 ## JetBrains tooling & AI workflow
 
 - **PyCharm Community 2025.3** was installed and used as the project IDE. The committed `.idea/` folder contains run configurations for `pytest`, GRID ingestion and the local server, plus the SkyDraft inspection profile. Headless inspection output and the readable summary are committed under `docs/evidence/pycharm-inspection/` and `docs/evidence/pycharm-inspection.txt`.
 
-- **AI workflow (honest note):** an AI coding agent (OpenBot, running a DeepSeek-family model) accelerated implementation, test authoring, browser QA and documentation under human direction. It was **not** JetBrains Junie or JetBrains Air. See [AI_SHOWCASE.md](AI_SHOWCASE.md) for what AI did, what it got wrong, and how PyCharm's inspections and tests caught issues.
+- **AI workflow (honest note):** the original build was implemented with an AI coding agent (OpenBot, running a DeepSeek-family model) under human direction, verified with PyCharm Community 2025.3 inspections. JetBrains Junie and JetBrains Air were not used during that first build. After the initial submission, the hackathon's All Products Pack and AI Ultimate licences were activated on the student JetBrains Account, and **Junie CLI 26.12.2** was used in headless mode for a pre-deadline review of the Best-of-5 and local-persistence changes. See [AI_SHOWCASE.md](AI_SHOWCASE.md) for the full timeline and what changed after its review.
 
 ## Project structure
 
@@ -210,7 +210,7 @@ skydraft/
 │   └── roles.py                      # primary role map for 155 LoL champions
 ├── tests/test_pipeline.py            # pytest: schema, Fearless, model, helpers
 ├── web/
-│   ├── src/lib/draft.ts + draft.test.ts   # Fearless draft engine + 11 tests
+│   ├── src/lib/draft.ts + draft.test.ts   # Fearless draft engine + 13 tests
 │   ├── src/lib/data.ts               # filtering, tendencies, macro, probability
 │   ├── src/components/               # charts, brand marks, icons
 │   ├── src/pages/                    # 5 product surfaces

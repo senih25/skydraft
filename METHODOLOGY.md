@@ -115,7 +115,7 @@ python -m skydraft.report --data data/dataset.json --out docs/SCOUTING_REPORT.md
 
 # 3) tests
 python -m pytest -q          # 10 tests
-cd web && npm test           # 11 tests
+cd web && npm test           # 13 tests
 cd web && npm run build      # TypeScript + Vite production build
 
 # 4) serve the full build locally
@@ -137,5 +137,5 @@ The public GitHub Pages build uses `python -m skydraft.demo --out web/public/dat
 ## 6. Tooling evidence
 
 - **PyCharm Community 2025.3** (build PY-253.28294.336): headless inspection with the SkyDraft profile via `bin/inspect.bat`; raw XML reports in `docs/evidence/pycharm-inspection/`, readable summary in `docs/evidence/pycharm-inspection.txt`. Findings are style/unused-code hints plus CSS stylistic notices and the expected missing-SDK notice in headless mode; no unresolved-reference or syntax errors in `skydraft/`. `.idea/` with run configurations is committed.
-- **Tests actually run:** `pytest`: 10 passed; `vitest`: 11 passed; `tsc -b && vite build`: passed; Playwright browser audit: no console errors, no horizontal overflow at 1440/1280/390 px; real Draft Room auto-complete → lock & advance → Game 2 prior pick rejected verified.
-- **AI assistance:** disclosed in [AI_SHOWCASE.md](AI_SHOWCASE.md) — OpenBot AI coding agent (DeepSeek-family model) paired with PyCharm; not JetBrains Junie.
+- **Tests actually run:** `pytest`: 10 passed; `vitest`: 13 passed; `tsc -b && vite build`: passed; Playwright browser audit: no console errors, no horizontal overflow at 1440/1280/390 px; Draft Room auto-complete → lock & advance → Game 2 prior pick rejected, reload persistence, Game 5 boundary and 3-win series end verified.
+- **AI assistance:** disclosed in [AI_SHOWCASE.md](AI_SHOWCASE.md) — the original build paired PyCharm Community 2025.3 with OpenBot (DeepSeek-family model), not JetBrains Junie or Air. After the initial submission, JetBrains AI Ultimate/All Products Pack were activated and Junie CLI 26.12.2 performed a headless review of the Best-of-5 and local-persistence hardening.
