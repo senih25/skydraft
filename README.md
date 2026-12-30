@@ -49,6 +49,10 @@ SkyDraft puts all three on one screen, every number carrying its sample size. Th
 5. **Macro Lab → Methodology:** see the objective matrix, model validation and calibration, and the limits of each claim.
 6. **Video (2:32, silent, captioned):** https://youtu.be/BwS8U_dr4o8 — shows the local GRID-powered build, because the licence allows only aggregates and a synthetic demo in public.
 
+![Fearless ledger blocks a Game 1 pick in Game 2](docs/demo/fearless-ledger-rejection.gif)
+
+*GIF from the public synthetic demo: auto-complete Game 1, lock it, and the Game 2 Fearless ledger removes all 10 picks from the pool. Searching a Game 1 pick (Urgot) returns no available champion.*
+
 ### Screenshots (local build with official GRID data)
 
 | Draft Room | Scout Report |
